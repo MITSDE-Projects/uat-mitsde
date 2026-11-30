@@ -156,7 +156,7 @@
   },{
     "@type": "Question",
     "name": "How are sessions delivered, and what is the time commitment?",
-    "acceptedAnswer": { "@type": "Answer", "text": "Sessions are offline, and the programme needs about 16 hours per week." }
+    "acceptedAnswer": { "@type": "Answer", "text": "Sessions are online, and the programme needs about 16 hours per week." }
   },{
     "@type": "Question",
     "name": "Will I get mentor access?",
@@ -197,7 +197,7 @@
     "@context": "https://schema.org",
     "@type": "CollegeOrUniversity",
     "name": "MIT School of Distance Education",
-    "alternate Name": "MIT SDE",
+    "alternateName": "MIT SDE",
     "url": "https://mitsde.com",
     "logo": "https://mitsde.com/assets/images/new/logo-mit-school-of-distance-education.png",
     "contactPoint": {
@@ -251,7 +251,7 @@
                         <div class="vertical-divider-3"></div>
                         <img src="assets-new/images/entrepreneurship-and-ai/Entrelogy-logo.webp" alt="Entrelogy Business School" />
                     </div>
-                    <span class="eai-badge"><i class="fa-solid fa-award"></i> Exclusive MIT &amp; Entrelogy Alumni Status</span>
+                    <!-- <span class="eai-badge"><i class="fa-solid fa-award"></i> Exclusive MIT &amp; Entrelogy Alumni Status</span> -->
                 </div>
 
                 <div class="ph-right">
@@ -265,21 +265,21 @@
             <div class="ph-specs-wrap">
                 <div class="ph-specs">
                     <a href="pgdm-executive-in-entrepreneurship-and-ai"><button class="ph-spec-pill is-active">Entrepreneurship &amp; AI</button></a>
-                    <a href="digital-marketing-strategist"><button class="ph-spec-pill">Chief Digital Marketing Strategist Program</button></a>
-                    <a href="pgdm-executive-in-digital-marketing"><button class="ph-spec-pill">Digital Marketing</button></a>
-                    <a href="pgdm-executive-in-business-analytics"><button class="ph-spec-pill">Business Analytics</button></a>
-                    <a href="pgdm-executive-in-information-technology"><button class="ph-spec-pill">Information Technology</button></a>
-                    <a href="pgdm-executive-in-modern-project-management"><button class="ph-spec-pill">Project Management</button></a>
-                    <a href="pgdm-executive-in-technology-and-operations-management"><button class="ph-spec-pill">Technology & Operations</button></a>
-                    <a href="pgdm-executive-in-human-capital-management"><button class="ph-spec-pill">Human Capital Management</button></a>
-                    <a href="pgdm-executive-in-banking-financial-services"><button class="ph-spec-pill">Banking &amp; Financial Services</button></a>
-                    <a href="pgdm-executive-in-finance-management"><button class="ph-spec-pill">Finance Management</button></a>
-                    <a href="pgdm-executive-in-strategic-marketing-management"><button class="ph-spec-pill">Strategic Marketing Management</button></a>
-                    <a href="pgdm-executive-in-material-management"><button class="ph-spec-pill">Material Management</button></a>
-                    <a href="pgdm-executive-in-global-logistics-and-supply-chain-management"><button class="ph-spec-pill">Global Logistics & Supply Chain</button></a>
-                    <a href="pgdm-executive-in-construction-and-project-management"><button class="ph-spec-pill">Construction and Project</button></a>
-                    <a href="pgdm-executive-in-international-business"><button class="ph-spec-pill">International Business</button></a>
-                    <a href="pgdm-executive-in-sustainability-esg"><button class="ph-spec-pill">Sustainability & ESG</button></a>
+                    <a href="digital-marketing-strategist" target="_blank" rel="noopener"><button class="ph-spec-pill">Chief Digital Marketing Strategist Program</button></a>
+                    <a href="pgdm-executive-in-digital-marketing" target="_blank" rel="noopener"><button class="ph-spec-pill">Digital Marketing</button></a>
+                    <a href="pgdm-executive-in-business-analytics" target="_blank" rel="noopener"><button class="ph-spec-pill">Business Analytics</button></a>
+                    <a href="pgdm-executive-in-information-technology" target="_blank" rel="noopener"><button class="ph-spec-pill">Information Technology</button></a>
+                    <a href="pgdm-executive-in-modern-project-management" target="_blank" rel="noopener"><button class="ph-spec-pill">Project Management</button></a>
+                    <a href="pgdm-executive-in-technology-and-operations-management" target="_blank" rel="noopener"><button class="ph-spec-pill">Technology & Operations</button></a>
+                    <a href="pgdm-executive-in-human-capital-management" target="_blank" rel="noopener"><button class="ph-spec-pill">Human Capital Management</button></a>
+                    <a href="pgdm-executive-in-banking-financial-services" target="_blank" rel="noopener"><button class="ph-spec-pill">Banking &amp; Financial Services</button></a>
+                    <a href="pgdm-executive-in-finance-management" target="_blank" rel="noopener"><button class="ph-spec-pill">Finance Management</button></a>
+                    <a href="pgdm-executive-in-strategic-marketing-management" target="_blank" rel="noopener"><button class="ph-spec-pill">Strategic Marketing Management</button></a>
+                    <a href="pgdm-executive-in-material-management" target="_blank" rel="noopener"><button class="ph-spec-pill">Material Management</button></a>
+                    <a href="pgdm-executive-in-global-logistics-and-supply-chain-management" target="_blank" rel="noopener"><button class="ph-spec-pill">Global Logistics & Supply Chain</button></a>
+                    <a href="pgdm-executive-in-construction-and-project-management" target="_blank" rel="noopener"><button class="ph-spec-pill">Construction and Project</button></a>
+                    <a href="pgdm-executive-in-international-business" target="_blank" rel="noopener"><button class="ph-spec-pill">International Business</button></a>
+                    <a href="pgdm-executive-in-sustainability-esg" target="_blank" rel="noopener"><button class="ph-spec-pill">Sustainability & ESG</button></a>
                 </div>
                 <p class="ph-specs-hint">Select a category above to explore all available specializations, fees,
                     duration, and learning outcomes.</p>
@@ -313,7 +313,7 @@
                         <li>
                             <div class="program-feature">
                                 <p>Format</p>
-                                <span>Offline</span>
+                                <span>Online</span>
                                 <small>about 16 hours per week</small>
                             </div>
                         </li>
@@ -321,7 +321,7 @@
                             <div class="program-feature">
                                 <p>Course fee</p>
                                 <span>INR 8,50,000</span>
-                                <small>INR 6,50,000 Academic + INR 2,00,000 International Immersions</small>
+                                <small>(INR 6,50,000 Academic + INR 2,00,000 International Immersions)</small>
                             </div>
                         </li>
                         <li class="enquiry-btn-wrap">
@@ -817,7 +817,7 @@
                 $eai_faq = [
                     ['What is the duration of the programme?', '15 months: 9 months of live sessions, a 3-month Capstone Project and 3 months of mentorship.'],
                     ['Who is eligible?', 'Any graduate with at least 1 year of work experience.'],
-                    ['How are sessions delivered, and what is the time commitment?', 'Sessions are offline, and the programme needs about 16 hours per week.'],
+                    ['How are sessions delivered, and what is the time commitment?', 'Sessions are online, and the programme needs about 16 hours per week.'],
                     ['Will I get mentor access?', 'Yes. Learners get 1:1 mentoring from industry leaders to help build their startups.'],
                     ['What learning resources are provided?', 'PPTs, e-books, case studies, guest lectures and community access.'],
                     ['What certificates will I receive?', 'The PGDM Executive certificate, an Entrelogy independent certificate and a Google Ads certificate.'],
@@ -851,17 +851,6 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
     <script>
-        // Specialisation pill switcher
-        (function () {
-            var pills = document.querySelectorAll('.ph-spec-pill');
-            pills.forEach(function (pill) {
-                pill.addEventListener('click', function () {
-                    pills.forEach(function (p) { p.classList.remove('is-active'); });
-                    pill.classList.add('is-active');
-                });
-            });
-        })();
-
         // Faculty carousel
         new Swiper('.dms-faculty-swiper', {
             slidesPerView: 1.2,
