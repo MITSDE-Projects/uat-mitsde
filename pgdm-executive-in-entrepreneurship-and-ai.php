@@ -54,8 +54,8 @@
         .eai-section, .eai-why-section { padding: 3rem 0; }
 
         /* Why You Need This Programme — quote box */
-        .eai-why-box { background: var(--bg-light); border-left: 4px solid var(--primary-orange); border-radius: 14px; padding: 1.75rem 2rem; }
-        .eai-why-quote { font-size: var(--fz-large); font-weight: 700; font-style: italic; color: var(--text-dark); line-height: 1.6; }
+        .eai-why-box { background: var(--bg-light); border-radius: 14px; padding: 1.75rem 2rem; }
+        /* .eai-why-quote { font-size: var(--fz-large); font-weight: 700; color: var(--text-dark); line-height: 1.6; } */
 
         /* Icon cards (Who is this for / Certificates / Why choose) */
         .eai-grid { display: grid; gap: 1rem; margin-top: 1rem; }
@@ -414,8 +414,7 @@
 
             <div class="eai-why-box">
                 <p class="eai-why-quote">Would you learn swimming from a textbook, taught by someone who has never swum? Then why learn entrepreneurship from people who have never run a business?</p>
-                <p>In this programme you learn, hands-on, how to build a successful startup, raise funds and scale your business. You learn directly from leading founders, VCs, entrepreneurs and startup leaders.</p>
-                <p class="mb-0">If you want to build a successful business, learn from people who have already done it. This programme closes the gap between traditional learning and hands-on learning.</p>
+                <p>In this programme you learn, hands-on, how to build a successful startup, raise funds and scale your business. You learn directly from leading founders, VCs, entrepreneurs and startup leaders. If you want to build a successful business, learn from people who have already done it. This programme closes the gap between traditional learning and hands-on learning.</p>
             </div>
         </div>
     </section>
@@ -576,11 +575,11 @@
                             <div class="pgcs-left">
                                 <span class="pgcs-tag"><span class="pgcs-tag-inner">Semester 1</span></span>
                                 <ul class="pgcs-course-list">
-                                    <li>Foundation of Business Management (Credits = 6)</li>
-                                    <li>Strategic Management &amp; Business Policy (Credits = 4)</li>
+                                    <li>Foundation of Business Management <br> (Credits = 6)</li>
+                                    <li>Strategic Management &amp; Business Policy <br> (Credits = 4)</li>
                                     <li>International Immersion – Project (Credits = 6)</li>
                                     <li>Sales, Marketing &amp; Branding (Credits = 8)</li>
-                                    <li>Emerging Technologies &amp; Innovation (Credits = 4)</li>
+                                    <li>Emerging Technologies &amp; Innovation <br> (Credits = 4)</li>
                                 </ul>
                             </div>
                             <div class="pgcs-right">
@@ -602,7 +601,7 @@
                                 <ul class="pgcs-course-list">
                                     <li>Finance &amp; Fundraising (Credits = 4)</li>
                                     <li>Global Business (Credits = 4)</li>
-                                    <li>International Immersion – Capstone Project (Credits = 6)</li>
+                                    <li>International Immersion – Capstone Project <br> (Credits = 6)</li>
                                     <li>Leadership (Credits = 4)</li>
                                     <li>Team Building (Credits = 4)</li>
                                     <li>Legal Aspects of Business (Credits = 4)</li>
@@ -661,19 +660,19 @@
                 <div class="fs-card">
 
                     <div class="fs-left">
-                        <p>Total programme fee</p>
+                        <p>The total programme fee is </p>
                         <h3 class="fs-main-amount">INR 8,50,000/-</h3>
-                        <p>Academic ₹6,50,000 + International Immersions (Dubai + China) ₹2,00,000</p>
+                        <p>with no additional fees. <br>(Academic ₹6,50,000 + International Immersions (Dubai + China) ₹2,00,000)</p>
                         <a href="#" data-bs-toggle="modal" data-bs-target="#eqModal" class="btn-fs-dark">Talk to our expert</a>
 
                         <div class="fs-scholarship">
-                            <h4 class="fs-scholarship-heading">Scholarship</h4>
-                            <div class="fs-scholarship-grid">
+                            <h4 class="fs-scholarship-heading">Scholarship: Merit-based up to 50%</h4>
+                            <!-- <div class="fs-scholarship-grid">
                                 <div class="fs-scholarship-item">
                                     <p class="fs-scholarship-title">Merit-based</p>
                                     <p class="fs-scholarship-desc">up to 50%</p>
                                 </div>
-                            </div>
+                            </div> -->
                         </div><!-- /fs-scholarship -->
                     </div>
 
@@ -717,14 +716,15 @@
 
                 </div><!-- /fs-card -->
 
-                <div class="fs-note-wrap">
+                <!-- <div class="fs-note-wrap">
                     <div class="pgcs-note">
                         <h3 class="pgcs-note-heading">Note :</h3>
                         <ul class="pgcs-note-list">
                             <li>The total programme fee is INR 8,50,000, with no additional fees.</li>
                         </ul>
                     </div>
-                </div><!-- /fs-note-wrap -->
+                </div> -->
+                <!-- /fs-note-wrap -->
 
             </div><!-- /fs-outer -->
         </div>
