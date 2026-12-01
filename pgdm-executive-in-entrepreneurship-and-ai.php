@@ -24,7 +24,7 @@
     <meta property="og:description" content="15-month PGDM Executive in Entrepreneurship & AI. Build and launch your startup, with immersions in Dubai and China, 1:1 mentoring and investor pitching. Apply now.">
     <meta property="og:type" content="website">
     <!-- TODO: replace with this programme's own banner once designed -->
-    <meta property="og:image" content="https://mitsde.com/assets-new/images/banner/chief-digital-marketing-strategist-program.webp">
+    <meta property="og:image" content="https://mitsde.com/assets-new/images/banner/entrepreneurship-and-ai.webp">
     <!-- / OG TAG -->
 
     <link rel="icon" type="image/png" href="assets-new/images/favicon-mit.ico" />
@@ -42,12 +42,12 @@
         /* Hero: breathing room under the breadcrumb + intro line under the H1 */
         .eai-hero .ph-layout { margin-top: 2rem; }
         .eai-hero .ph-heading { margin-bottom: 0.75rem; }
-        .eai-hero-intro { max-width: 520px; font-size: var(--fz-medium); color: var(--text-dark); line-height: 1.6; margin-bottom: 1.5rem; }
+        .eai-hero-intro { max-width: 520px; font-size: var(--fz-medium); font-weight: 700; color: var(--text-dark); line-height: 1.6; margin-bottom: 1.5rem; }
 
-        /* Hero: "Co-designed with" MITSDE | Entrelogy */
-        .eai-codesign-label { font-size: var(--fz-medium); font-weight: 400; color: var(--text-dark); margin-bottom: 0.5rem; }
+        /* Hero: "Co-designed with" MIT India + MITSDE | Entrelogy — both logos the same height */
+        .eai-codesign-label { font-size: var(--fz-medium); font-weight: 700; color: var(--text-dark); margin-bottom: 0.5rem; }
         .eai-codesign { justify-content: flex-start; }
-        .eai-codesign img { width: 170px; }
+        .eai-codesign img { width: auto; height: 40px; max-width: 100%; }
         .eai-badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: var(--bg-light); border: 1px solid var(--primary-orange); color: var(--primary-orange); font-size: var(--fz-small); font-weight: 600; }
 
         /* Section spacing */
@@ -59,7 +59,6 @@
 
         /* Icon cards (Who is this for / Certificates / Why choose) */
         .eai-grid { display: grid; gap: 1rem; margin-top: 1rem; }
-        .eai-grid-5 { grid-template-columns: repeat(5, 1fr); }
         .eai-grid-3 { grid-template-columns: repeat(3, 1fr); }
         .eai-card { border: 1px solid rgb(0, 0, 0); border-radius: 14px; padding: 1.5rem 1.25rem; text-align: center; transition: border-color 0.2s, box-shadow 0.2s; }
         .eai-card:hover { border-color: var(--primary-orange); box-shadow: 0 8px 24px rgba(234, 88, 12, 0.15); }
@@ -67,15 +66,41 @@
         .eai-card h3 { font-size: var(--fz-normal); font-weight: 700; color: var(--text-dark); margin: 0; line-height: 1.4; }
         .eai-card p { font-size: var(--fz-xsmall); color: var(--text-light); margin: 0.35rem 0 0; }
 
-        /* Numbered steps (Learning Roadmap 5 / Application Process 7) */
-        .eai-steps { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 1rem; }
-        .eai-steps-5 { grid-template-columns: repeat(5, 1fr); }
-        .eai-steps-7 { grid-template-columns: repeat(7, 1fr); }
-        .eai-steps li { border: 1px solid rgb(0, 0, 0); border-radius: 14px; padding: 1.25rem 1rem; background: var(--white); }
-        .eai-step-no { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; background: var(--primary-orange); color: var(--white); font-weight: 700; margin-bottom: 0.6rem; }
-        .eai-steps h3 { font-size: var(--fz-normal); font-weight: 700; color: var(--text-dark); margin: 0 0 0.35rem; line-height: 1.35; }
-        .eai-steps p { font-size: var(--fz-xsmall); color: var(--text-light); margin: 0; }
-        .eai-steps-7 h3 { font-size: var(--fz-small); margin: 0; }
+        /* Who Is This Programme For — one peach strip, 5 columns split by thin lines */
+        .eai-who { display: grid; grid-template-columns: repeat(5, 1fr); row-gap: 1.75rem; margin-top: 1rem; padding: 1.75rem 0.5rem; background: var(--bg-light); border-radius: 16px; }
+        .eai-who-item { padding: 0 1rem; text-align: center; border-left: 1px solid #ead9cc; }
+        .eai-who-item:first-child { border-left: 0; }
+        .eai-who-item img { display: block; height: 40px; width: auto; margin: 0 auto 0.85rem; }
+        .eai-who-item h3 { font-size: var(--fz-normal); font-weight: 500; color: var(--text-dark); line-height: 1.4; margin: 0; }
+
+        /* Numbered flow (Learning Roadmap 5 / Application Process 7).
+           Idea from the KPMG .approach-stepper (circle + connector), but grid-based so each
+           connector runs circle-to-circle: a 1px line with a dot at each end, drawn by li::after. */
+        .eai-flow { list-style: none; padding: 0; margin: 1.75rem 0 0; display: grid; grid-template-columns: repeat(5, 1fr); column-gap: 1rem; }
+        .eai-flow-7 { grid-template-columns: repeat(7, 1fr); column-gap: 0.75rem; }
+        .eai-flow li { position: relative; text-align: center; }
+        .eai-flow-no { position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin: 0 auto 1rem; border-radius: 50%; background: #FFEBE2; color: var(--text-dark); font-size: var(--fz-normal); font-weight: 700; }
+        .eai-flow li:not(:last-child)::after {
+            content: ''; position: absolute; top: 18px; left: calc(50% + 32px); width: calc(100% - 64px + 1rem); height: 5px;
+            background:
+                radial-gradient(circle, #000 2px, transparent 2.5px) left center / 5px 5px no-repeat,
+                radial-gradient(circle, #000 2px, transparent 2.5px) right center / 5px 5px no-repeat,
+                linear-gradient(#000, #000) center / 100% 1px no-repeat;
+        }
+        .eai-flow-7 li:not(:last-child)::after { width: calc(100% - 64px + 0.75rem); }
+        .eai-flow h3 { font-size: var(--fz-large); font-weight: 600; color: var(--text-dark); margin: 0 0 0.6rem; line-height: 1.35; }
+        .eai-flow p { margin: 0 auto; font-size: var(--fz-small); color: var(--text-dark); line-height: 1.5; }
+        .eai-flow-7 h3 { font-size: var(--fz-small); margin: 0; }
+        .eai-flow + .eai-info-row { margin-top: 3.5rem; }
+
+        .eai-apply { background: linear-gradient(145deg, #FFE6D7 40%, #f8854c 100%); }
+        .eai-apply .section-heading { text-align: center; }
+        .eai-apply .eai-flow-no { background: var(--white); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); }
+
+        /* Career and Venture Paths — pills, highlighted on hover */
+        .eai-paths { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; padding: 0; margin: 1rem 0 1.5rem; }
+        .eai-paths li { padding: 6px 16px; border-radius: 999px; background: #fdebd3; color: var(--text-dark); font-size: var(--fz-small); font-weight: 500; cursor: default; transition: background 0.2s; }
+        .eai-paths li:hover { background: #f4b9a0; }
 
         /* Two info boxes side by side (Resources + Tools, Capstone + Hands-on) */
         .eai-info-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.5rem; }
@@ -98,25 +123,40 @@
 
         .dms-faculty-section .faculty-card h4 { margin-bottom: 0.75rem; }
 
-        @media (max-width: 1199px) {
-            .eai-steps-7 { grid-template-columns: repeat(4, 1fr); }
-        }
         @media (max-width: 991px) {
-            .eai-grid-5 { grid-template-columns: repeat(3, 1fr); }
-            .eai-steps-5 { grid-template-columns: repeat(3, 1fr); }
+            .eai-who { grid-template-columns: repeat(3, 1fr); }
+            .eai-who-item { border-left: 0; }
             .eai-info-row { grid-template-columns: 1fr; }
+            /* Flow turns vertical: circle on the left, text on the right, connector runs down */
+            .eai-flow, .eai-flow-7 { grid-template-columns: 1fr; row-gap: 1.75rem; max-width: 520px; }
+            .eai-apply .eai-flow { margin-left: auto; margin-right: auto; }
+            .eai-flow li { display: grid; grid-template-columns: 40px 1fr; column-gap: 0.9rem; align-items: center; text-align: left; }
+            .eai-flow-no { grid-row: span 2; margin: 0; align-self: start; }
+            .eai-flow h3, .eai-flow p { grid-column: 2; max-width: none; margin: 0; }
+            .eai-flow h3 { margin-top: 0.5rem; }
+            .eai-flow p br { display: none; } /* vertical list: description wraps naturally */
+            .eai-flow-7 h3 { margin-top: 0; align-self: center; grid-row: span 2; }
+            .eai-flow-7 h3 br { display: none; } /* vertical list: label reads on one line */
+            .eai-flow li:not(:last-child)::after, .eai-flow-7 li:not(:last-child)::after {
+                top: 44px; left: 17.5px; width: 5px; height: calc(100% - 48px + 1.75rem);
+                background:
+                    radial-gradient(circle, #000 2px, transparent 2.5px) center top / 5px 5px no-repeat,
+                    radial-gradient(circle, #000 2px, transparent 2.5px) center bottom / 5px 5px no-repeat,
+                    linear-gradient(#000, #000) center / 1px 100% no-repeat;
+            }
         }
         @media (max-width: 768px) {
-            .eai-grid-5, .eai-grid-3 { grid-template-columns: 1fr 1fr; }
-            .eai-steps-5, .eai-steps-7 { grid-template-columns: 1fr 1fr; }
+            .eai-grid-3 { grid-template-columns: 1fr 1fr; }
+            .eai-who { grid-template-columns: 1fr 1fr; }
             .eai-why-box { padding: 1.25rem; }
-            .eai-codesign img { width: 130px; }
+            .eai-codesign img { height: 32px; }
             .eai-hero .ph-layout { margin-top: 1.25rem; }
         }
         @media (max-width: 480px) {
             .eai-hero-intro, .eai-codesign-label { text-align: center; }
-            .eai-codesign { justify-content: center; }
-            .eai-grid-5, .eai-grid-3, .eai-steps-5, .eai-steps-7 { grid-template-columns: 1fr; }
+            .eai-codesign { justify-content: center; gap: 1rem; }
+            .eai-codesign img { height: 28px; }
+            .eai-grid-3 { grid-template-columns: 1fr; }
         }
     </style>
 
@@ -124,7 +164,7 @@
         "@context": "https://schema.org/",
         "@type": "Product",
         "name": "PGDM Executive in Entrepreneurship & AI – MIT SDE x Entrelogy",
-        "image": "https://mitsde.com/assets-new/images/banner/chief-digital-marketing-strategist-program.webp",
+        "image": "https://mitsde.com/assets-new/images/banner/entrepreneurship-and-ai.webp",
         "description": "15-month PGDM Executive in Entrepreneurship & AI. Build and launch your startup, with immersions in Dubai and China, 1:1 mentoring and investor pitching. Apply now.",
         "brand": {
             "@type": "Brand",
@@ -247,7 +287,7 @@
                     <p class="eai-hero-intro">An execution-led, hands-on practical learning programme designed to help aspiring entrepreneurs build successful startups.</p>
                     <p class="eai-codesign-label">Co-designed with</p>
                     <div class="ph-sub eai-codesign">
-                        <img src="assets-new/images/logo_mitsde.png" alt="MIT School of Distance Education" />
+                        <img src="assets-new/images/entrepreneurship-and-ai/mitindia-mit-logo.webp" alt="MIT India and MIT School of Distance Education" />
                         <div class="vertical-divider-3"></div>
                         <img src="assets-new/images/entrepreneurship-and-ai/Entrelogy-logo.webp" alt="Entrelogy Business School" />
                     </div>
@@ -255,8 +295,7 @@
                 </div>
 
                 <div class="ph-right">
-                    <!-- TODO: temporary banner (borrowed from the Digital Marketing Strategist page) -->
-                    <img src="assets-new/images/banner/chief-digital-marketing-strategist-program.webp" alt="PGDM Executive in Entrepreneurship &amp; AI" />
+                    <img src="assets-new/images/banner/entrepreneurship-and-ai.webp" alt="PGDM Executive in Entrepreneurship &amp; AI" />
                 </div>
 
             </div><!-- /ph-layout -->
@@ -386,12 +425,12 @@
         <div class="container">
             <h2 class="section-heading"><span class="text-orange">Who Is This </span>Programme For?</h2>
 
-            <div class="eai-grid eai-grid-5">
-                <div class="eai-card"><i class="fa-solid fa-rocket"></i><h3>Aspiring founders</h3></div>
-                <div class="eai-card"><i class="fa-solid fa-users"></i><h3>Family-business successors</h3></div>
-                <div class="eai-card"><i class="fa-solid fa-rotate-right"></i><h3>Failed founders</h3></div>
-                <div class="eai-card"><i class="fa-solid fa-briefcase"></i><h3>Working professionals looking for a career switch</h3></div>
-                <div class="eai-card"><i class="fa-solid fa-lightbulb"></i><h3>Startup enthusiasts</h3></div>
+            <div class="eai-who">
+                <div class="eai-who-item"><img src="assets-new/images/entrepreneurship-and-ai/icons/icon-1.webp" alt="" /><h3>Aspiring<br> Founders</h3></div>
+                <div class="eai-who-item"><img src="assets-new/images/entrepreneurship-and-ai/icons/icon-2.webp" alt="" /><h3>Family Business<br> Successors</h3></div>
+                <div class="eai-who-item"><img src="assets-new/images/entrepreneurship-and-ai/icons/icon-3.webp" alt="" /><h3>Failed<br> Founders</h3></div>
+                <div class="eai-who-item"><img src="assets-new/images/entrepreneurship-and-ai/icons/icon-4.webp" alt="" /><h3>Working Professionals<br> Looking for a Career Switch</h3></div>
+                <div class="eai-who-item"><img src="assets-new/images/entrepreneurship-and-ai/icons/icon-5.webp" alt="" /><h3>Startup<br> Enthusiasts</h3></div>
             </div>
         </div>
     </section>
@@ -471,12 +510,12 @@
         <div class="container">
             <h2 class="section-heading"><span class="text-orange">Learning Roadmap: </span>Idea to Launch</h2>
 
-            <ol class="eai-steps eai-steps-5">
-                <li><span class="eai-step-no">1</span><h3>Ideation</h3><p>Generate a startup idea using methods such as design thinking.</p></li>
-                <li><span class="eai-step-no">2</span><h3>Validation</h3><p>Validate the idea through MVP testing and customer willingness-to-pay testing.</p></li>
-                <li><span class="eai-step-no">3</span><h3>Implementation</h3><p>Take the startup live with a small batch to generate traction.</p></li>
-                <li><span class="eai-step-no">4</span><h3>Incubation</h3><p>Improve traction and pitch to investors to scale.</p></li>
-                <li><span class="eai-step-no">5</span><h3>Launch</h3><p>Apply learnings from earlier phases to launch all-out in the market.</p></li>
+            <ol class="eai-flow">
+                <li><span class="eai-flow-no">1</span><h3>Ideation</h3><p>Generate a startup idea<br> using methods such as<br> design thinking.</p></li>
+                <li><span class="eai-flow-no">2</span><h3>Validation</h3><p>Validate the idea through<br> MVP testing and customer<br> willingness-to-pay assessments.</p></li>
+                <li><span class="eai-flow-no">3</span><h3>Implementation</h3><p>Take the startup live with<br> a small batch to generate<br> initial traction.</p></li>
+                <li><span class="eai-flow-no">4</span><h3>Incubation</h3><p>Improve traction and<br> pitch to investors for<br> scaling.</p></li>
+                <li><span class="eai-flow-no">5</span><h3>Launch</h3><p>Apply learnings from the<br> earlier phases to launch the<br> venture in the market.</p></li>
             </ol>
 
             <div class="eai-info-row">
@@ -685,42 +724,30 @@
                             <li>The total programme fee is INR 8,50,000, with no additional fees.</li>
                         </ul>
                     </div>
-                    <div class="faq-list">
-
-                        <div class="faq-item is-open">
-                            <button class="faq-q" style="background: white;" aria-expanded="false">
-                                <span>Career and Venture Paths</span>
-                                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                                </svg>
-                            </button>
-                            <div class="faq-a" style="background: transparent;">
-                                <ul class="ac-list text-dark">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <li>Founder</li>
-                                            <li>Entrepreneur</li>
-                                            <li>Startup Consultant</li>
-                                            <li>Product Lead</li>
-                                            <li>VC Analyst</li>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <li>Venture Capitalist</li>
-                                            <li>Angel Investor</li>
-                                            <li>Startup Leader</li>
-                                            <li>Growth Manager</li>
-                                        </div>
-                                    </div>
-                                </ul>
-                                <p class="text-dark mb-1"><strong>Career Support:</strong> Mock interviews, LinkedIn personal branding and personality development.</p>
-                                <p class="text-dark"><strong>Mentorship and Internships:</strong> Mentorship from industry leaders, plus selective internships with founders for high performers.</p>
-                            </div>
-                        </div>
-
-                    </div>
                 </div><!-- /fs-note-wrap -->
 
             </div><!-- /fs-outer -->
+        </div>
+    </section>
+
+    <!-- Career and Venture Paths (was an accordion inside the fees section) -->
+    <section class="eai-section pt-0">
+        <div class="container">
+            <h2 class="section-heading"><span class="text-orange">Career and </span>Venture Paths</h2>
+
+            <ul class="eai-paths">
+                <li>Founder</li>
+                <li>Entrepreneur</li>
+                <li>Startup Consultant</li>
+                <li>Product Lead</li>
+                <li>VC Analyst</li>
+                <li>Venture Capitalist</li>
+                <li>Angel Investor</li>
+                <li>Startup Leader</li>
+                <li>Growth Manager</li>
+            </ul>
+            <p class="text-dark mb-1"><strong>Career Support:</strong> Mock interviews, LinkedIn personal branding and personality development.</p>
+            <p class="text-dark mb-0"><strong>Mentorship and Internships:</strong> Mentorship from industry leaders, plus selective internships with founders for high performers.</p>
         </div>
     </section>
 
@@ -738,24 +765,24 @@
     </section>
 
     <!-- Application Process -->
-    <section class="eai-section pt-0">
+    <section class="eai-section eai-apply">
         <div class="container">
-            <h2 class="section-heading"><span class="text-orange">Application </span>Process</h2>
+            <h2 class="section-heading">Application Process</h2>
 
-            <ol class="eai-steps eai-steps-7">
-                <li><span class="eai-step-no">1</span><h3>Enquiry / lead registration</h3></li>
-                <li><span class="eai-step-no">2</span><h3>Programme details shared</h3></li>
-                <li><span class="eai-step-no">3</span><h3>1:1 interview with the founder</h3></li>
-                <li><span class="eai-step-no">4</span><h3>Offer letter issued</h3></li>
-                <li><span class="eai-step-no">5</span><h3>Document verification</h3></li>
-                <li><span class="eai-step-no">6</span><h3>Deposit payment to confirm admission</h3></li>
-                <li><span class="eai-step-no">7</span><h3>Admission confirmed</h3></li>
+            <ol class="eai-flow eai-flow-7">
+                <li><span class="eai-flow-no">1</span><h3>Enquiry / Lead<br> Registration</h3></li>
+                <li><span class="eai-flow-no">2</span><h3>Programme<br> Details Shared</h3></li>
+                <li><span class="eai-flow-no">3</span><h3>One-to-One Interview<br> with the Founder</h3></li>
+                <li><span class="eai-flow-no">4</span><h3>Offer Letter<br> Issued</h3></li>
+                <li><span class="eai-flow-no">5</span><h3>Document<br> Verification</h3></li>
+                <li><span class="eai-flow-no">6</span><h3>Deposit Payment to<br> Confirm Admission</h3></li>
+                <li><span class="eai-flow-no">7</span><h3>Admission<br> Confirmed</h3></li>
             </ol>
         </div>
     </section>
 
     <!-- Why Choose This Programme -->
-    <section class="eai-section pt-0">
+    <section class="eai-section">
         <div class="container">
             <h2 class="section-heading"><span class="text-orange">Why Choose </span>This Programme</h2>
 
