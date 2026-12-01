@@ -83,8 +83,90 @@
     <section class="py-4">
         <div class="container">
 
+            <!-- ═══ NOVEMBER 2026 ═══ -->
+            <h2 class="section-heading mt-2 mb-3">Contact Sessions November<span> 2026</span></h2>
+
+            <h3 class="module-title-new"><strong> Cohort Live session </strong></h3>
+
+            <div class="tbl-wrap">
+                <table class="tbl">
+                    <thead>
+                        <tr><th>Sr No</th><th>Subject</th><th>Program</th><th>Faculty Name</th><th>Date</th><th>Time</th></tr>
+                    </thead>
+
+                    <tbody>
+                        <!-- C16 Sem-1 -->
+                        <tr>
+                            <th colspan="6" style="text-align:center; background-color:#F47521; color:#fff;"><strong>C16 Sem-1</strong></th>
+                        </tr>
+                        <tr><td>1</td><td>Strategic Management and Business Policy</td><td>PGDM Exe-IB, S&amp;ESG</td><td>Dhanvi Awate</td><td>4-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+                        <tr><td>2</td><td>Foundations of Business Management</td><td>PGDM, PGDM Exe, PGCM-BA, PGDM Exe-IB, S&amp;ESG</td><td>Bonnie Rajesh</td><td>5-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+                        <tr><td>3</td><td>Product and Brand Strategy</td><td>PGCM-DM</td><td>Ansted Joseph</td><td>19-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+                        <tr><td>4</td><td>Accounting for Managers</td><td>PGDM, PGDM Exe, PGCM-BA</td><td>Pallavi Murdeshwar</td><td>20-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+                        <tr><td>5</td><td>Managerial Communication</td><td>PGDM, PGDM Exe, PGCM-BA</td><td>Gomati Ghosh</td><td>26-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+                        <tr><td>6</td><td>Principles of Marketing Management</td><td>PGCM-DM</td><td>Bonnie Rajesh</td><td>26-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+                        <tr><td>7</td><td>Managerial Economics</td><td>PGDM, PGDM Exe, PGCM-BA</td><td>Rajesh Raut</td><td>27-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+                        <tr><td>8</td><td>Strategic Marketing Communications</td><td>PGCM-DM</td><td>Rohan Das</td><td>27-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+                        <!-- C14 Sem-2 -->
+                        <tr>
+                            <th colspan="6" style="text-align:center; background-color:#F47521; color:#fff;"><strong>C14 Sem-2</strong></th>
+                        </tr>
+                        <tr><td>9</td><td>Social Media Marketing</td><td>PGCM-DM and PGDM Exe-DM</td><td>Deepak Verma</td><td>4-Nov-26</td><td>6:00 - 7:00 PM</td></tr>
+                        <tr><td>10</td><td>Lean Management System</td><td>PGDM Exe-TOM and PGDM -MaM, OM, PM</td><td>Mangesh Dande</td><td>4-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+                        <tr><td>11</td><td>Business Analytics</td><td>PGDBA</td><td>Sonali Kulkarni</td><td>5-Nov-26</td><td>6:00 - 7:00 PM</td></tr>
+                        <tr><td>12</td><td>Social Media Analytics and Future Trends</td><td>PGCM-DM and PGDM Exe-DM</td><td>Deepak Verma</td><td>18-Nov-26</td><td>6:00 - 7:00 PM</td></tr>
+                        <tr><td>13</td><td>Marketing Management</td><td>PGDM Exe-SMM and PGDM -MM</td><td>Bonnie Rajesh</td><td>18-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+                        <tr><td>14</td><td>Compensation Management and HR Audit</td><td>PGDM Exe-HCM</td><td>Ashish Mohture</td><td>18-Nov-26</td><td>7:00 - 8:00 PM</td></tr>
+                        <tr><td>15</td><td>Learning and Development</td><td>PGDM Exe-HCM and PGDM -HRM</td><td>Rachna Arora</td><td>19-Nov-26</td><td>7:00 - 9:00 PM</td></tr>
+                        <tr><td>16</td><td>Data Analytics and Visualization</td><td>PGDM- IT</td><td>Jyoti Yemul</td><td>19-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+                        <tr><td>17</td><td>Operations Management</td><td>PGDM Exe-TOM, MaM and PGDM -OM</td><td>Mangesh Dande</td><td>20-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+                        <tr><td>18</td><td>Consumer Behaviour</td><td>PGDM- MM</td><td>Bonnie Rajesh</td><td>20-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+                        <tr><td>19</td><td>Project Planning</td><td>PGDM Exe-MPM</td><td>Ashish Pathak</td><td>25-Nov-26</td><td>6:00 - 7:00 PM</td></tr>
+                        <tr><td>20</td><td>Financial Markets and Services</td><td>PGDM Exe-B&amp;FS, FM and PGDM- B&amp;FS</td><td>Rohan Bhase</td><td>25-Nov-26</td><td>6:30 - 8:30 PM</td></tr>
+                        <tr><td>21</td><td>Management Information System</td><td>PGDBA</td><td>Sonali Kulkarni</td><td>26-Nov-26</td><td>6:00 - 7:00 PM</td></tr>
+                        <tr><td>22</td><td>Financial Reporting, Statement and Analysis</td><td>PGDM- All</td><td>Rajesh Raut</td><td>26-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+                        <tr><td>23</td><td>Warehouse Management</td><td>PGDM Exe-GL&amp;SCM, MaM and PGDM- L&amp;SCM</td><td>Mangesh Dande</td><td>27-Nov-26</td><td>6:00 - 8:00 PM</td></tr>
+
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="module-title"><strong> LABs</strong></h3>
+
+            <div class="tbl-wrap">
+                <table class="tbl">
+                    <thead>
+                        <tr><th>Sr No</th><th>Company's Name</th><th>Engagement Activity</th><th>Domain</th><th>Industry/Sector</th><th>Speaker - Workshop</th><th>Topic - Workshop</th><th>Date of Workshop</th></tr>
+                    </thead>
+
+                    <tbody>
+                        <tr><td>1</td><td>MITSDE</td><td>MITSDE LABs</td><td>All</td><td>Project Management</td><td>B.T. Ade/Sakar Kalkotwar</td><td>Microsoft Project &amp; JIRA</td><td>21st Nov 2026</td></tr>
+
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="module-title"><strong> MITSDE- BOOTCAMP</strong></h3>
+
+            <div class="tbl-wrap">
+                <table class="tbl">
+                    <thead>
+                        <tr><th>Sr No</th><th>Company's Name</th><th>Engagement Activity</th><th>Domain</th><th>Industry/Sector</th><th>Speaker - Webinar</th><th>Topic - Webinar</th><th>Date of Webinar</th></tr>
+                    </thead>
+
+                    <tbody>
+                        <tr><td>1</td><td>MITSDE</td><td>MITSDE Bootcamp</td><td>All</td><td>Business Analytics</td><td>Dr. Chanakya Kumar</td><td>CPEA Session 2 - Logical Functions &amp; AI in Excel</td><td>1st Nov 2026</td></tr>
+                        <tr><td>2</td><td>MITSDE</td><td>MITSDE Bootcamp</td><td>All</td><td>Business Analytics</td><td>Dr. Chanakya Kumar</td><td>CPEA Session 3 - Pivot Tables &amp; Data Analysis</td><td>21st Nov 2026</td></tr>
+                        <tr><td>3</td><td>MITSDE</td><td>MITSDE Bootcamp</td><td>All</td><td>Business Analytics</td><td>Dr. Chanakya Kumar</td><td>CPEA Session 4 - Advanced VLOOKUP Techniques</td><td>22nd Nov 2026</td></tr>
+                        <tr><td>4</td><td>MITSDE</td><td>MITSDE Bootcamp</td><td>All</td><td>Communication</td><td>Ms. Gomati Ghosh</td><td>Managerial Communication Bootcamp -2</td><td>28th Nov 2026</td></tr>
+                        <tr><td>5</td><td>MITSDE</td><td>MITSDE Bootcamp</td><td>All</td><td>Business Analytics</td><td>Dr. Chanakya Kumar</td><td>CPEA Session 5 - VBA, Macros &amp; Power Query</td><td>29th Nov 2026</td></tr>
+
+                    </tbody>
+                </table>
+            </div>
+
             <!-- ═══ OCTOBER 2026 ═══ -->
-            <h2 class="section-heading mt-2 mb-3">Contact Sessions October<span> 2026</span></h2>
+            <h2 class="section-heading mt-5 mb-3">October<span> 2026</span></h2>
 
             <h3 class="module-title-new"><strong> Cohort Live session </strong></h3>
 
