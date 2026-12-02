@@ -364,7 +364,7 @@
                             </div>
                         </li>
                         <li class="enquiry-btn-wrap">
-                            <a href="https://entrelogy.com/pgdm.html" target="_blank" rel="noopener" class="btn btn-dark rounded-pill px-4 py-2">Download Brochure</a>
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#eqModal" class="btn btn-dark rounded-pill px-4 py-2">Download Brochure</a>
                         </li>
                     </ul>
                 </div>

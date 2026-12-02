@@ -129,10 +129,20 @@ window.faqKeepInView = function (btn, toggle) {
       current.pill.classList.add('is-active');
       if (current.pill !== activePill) {
         activePill = current.pill;
-        // Bring the newly-active pill into view within the horizontally
-        // scrollable pill strip — only on real change, so this doesn't
-        // fight the user's own manual swiping of the pills.
-        activePill.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        // Centre the newly-active pill within the horizontally scrollable
+        // pill strip — only on real change, so this doesn't fight the user's
+        // own manual swiping of the pills. Scrolls the STRIP only: the old
+        // scrollIntoView({block:'nearest'}) also scrolled the whole page down
+        // on load when the strip sat below the fold.
+        var strip = activePill.closest('.ph-specs');
+        if (strip) {
+          var pr = activePill.getBoundingClientRect();
+          var sr = strip.getBoundingClientRect();
+          strip.scrollTo({
+            left: strip.scrollLeft + (pr.left - sr.left) - (strip.clientWidth - pr.width) / 2,
+            behavior: 'smooth'
+          });
+        }
       }
     }
     window.addEventListener('scroll', onScroll, { passive: true });
