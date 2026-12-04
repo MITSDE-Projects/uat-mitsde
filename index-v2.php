@@ -55,9 +55,23 @@
 
   <section class="hero">
 
-    <video class="hero-video" autoplay muted loop playsinline>
-      <source src="assets-new/images/hero-bg-video.mp4" type="video/mp4">
+    <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets-new/images/hero-poster.webp">
+      <source src="assets-new/images/hero-bg-480.mp4" type="video/mp4" media="(max-width: 768px)">
+      <source src="assets-new/images/hero-bg-720.mp4" type="video/mp4">
     </video>
+    <script>
+      // Start the hero video as soon as it can play; if autoplay was blocked, retry on first interaction
+      (function () {
+        var v = document.getElementById('heroVideo');
+        if (!v) return;
+        v.muted = true;
+        function tryPlay() { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        v.addEventListener('canplay', tryPlay, { once: true });
+        ['touchstart', 'scroll', 'click'].forEach(function (evt) {
+          window.addEventListener(evt, function () { if (v.paused) tryPlay(); }, { once: true, passive: true });
+        });
+      })();
+    </script>
     <div class="hero-video-overlay"></div>
 
     <div class="container">
