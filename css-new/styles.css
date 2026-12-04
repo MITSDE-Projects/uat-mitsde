@@ -4560,7 +4560,17 @@ section.sr.sr-visible {
    so the hero is plain white — no clip-path. Form: city-hero-form.php.
 ═══════════════════════════════════════════ */
 .city-hero { background: var(--white); padding-top: 130px; padding-bottom: 2rem; border-bottom: 1px solid var(--black); }
-.city-hero-bg { position: absolute; top: 0; right: 0; height: 100%; max-width: 50%; object-fit: cover; object-position: left center; }
+/* The arrow tip of city-banner.webp sits 30.35% into the image (x 241 of 794, mid-height). The image
+   runs from --city-bg-left to the right edge, and is placed so the tip lands 100px left of the form at
+   every desktop width: arrow → orange → form → orange.
+   Tip target T = form left (50% + min(600px, 50%) − 12px padding − 260px form) − 100px.
+   With object-fit: cover scaled by width, tip = L + 0.3035 × (100% − L)  →  L = (T − 30.35%) / 0.6965.
+   Width is set explicitly (an absolute <img> ignores `right` when width is auto). */
+.city-hero-bg {
+    --city-bg-left: calc((50% + min(600px, 50%) - 372px - 30.35%) / 0.6965);
+    position: absolute; top: 0; left: var(--city-bg-left); width: calc(100% - var(--city-bg-left)); height: 100%;
+    object-fit: cover; object-position: left center;
+}
 .city-hero .ph-layout { justify-content: space-between; }
 .city-hero .ph-heading { margin-bottom: 0; max-width: 500px; }
 .city-hero .ph-heading span { color: var(--primary-orange); }
@@ -4596,10 +4606,9 @@ section.sr.sr-visible {
 .city-content .tbl { min-width: 0; }
 .city-subheading { font-size: var(--fz-large); font-weight: 700; color: var(--primary-orange); margin: 1.25rem 0 0.4rem; }
 
-/* Small laptop: narrower image; AICTE drops under a long heading instead of hitting it */
+/* Small laptop: AICTE drops under the heading so the arrow of the building image stays clear of it */
 @media (max-width: 1199px) {
-    .city-hero-bg { max-width: 40%; }
-    .city-hero .ph-sub { flex-wrap: wrap; }
+    .city-hero .ph-sub { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
     .city-hero .vertical-divider-3 { display: none; }
 }
 
@@ -4611,6 +4620,6 @@ section.sr.sr-visible {
 }
 @media (max-width: 768px) {
     .city-hero { padding-top: 110px; }
-    .city-hero .ph-sub { justify-content: center; }
+    .city-hero .ph-sub { justify-content: center; align-items: center; }
     .city-hero-desc { text-align: center; }
 }
