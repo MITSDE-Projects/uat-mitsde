@@ -70,7 +70,7 @@
           "name": "What subjects are covered in the marketing curriculum?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The main subjects included are marketing management, digital marketing, integrated marketing communication, product and brand management, and business analytics."
+            "text": "The main subjects included are marketing management, consumer behaviour, product and brand management, sales management, services marketing, international marketing, and digital and social media marketing."
           }
         },
         {
@@ -94,7 +94,7 @@
           "name": "Does the programme include digital marketing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, Digital Marketing is one of the important subjects in Semester III."
+            "text": "Yes, Digital and Social Media Marketing is one of the important subjects in Semester IV."
           }
         },
         {
@@ -236,41 +236,41 @@
                             <div class="gae-module-card">
                                 <h4>Semester I - Management Fundamentals</h4>
                                 <ul class="ac-list mt-0 mb-0 ps-3">
-                                    <li>Principles of Management</li>
-                                    <li>Indian Economy and Policy</li>
-                                    <li>Business Communication</li>
+                                    <li>Foundations of Business Management</li>
+                                    <li>Managerial Economics</li>
                                     <li>Accounting for Managers</li>
-                                    <li>Marketing Management</li>
-                                    <li>Legal and Business Environment</li>
+                                    <li>Managerial Communication - LAB (Credits = 2+2)</li>
+                                    <li>Leading People and Organization</li>
                                 </ul>
                             </div>
                             <div class="gae-module-card">
                                 <h4>Semester II - Business and Research Management</h4>
                                 <ul class="ac-list mt-0 mb-0 ps-3">
-                                    <li>Management Information System</li>
-                                    <li>Human Resource Management</li>
                                     <li>Research Methodology and Management Decision</li>
-                                    <li>Strategic Management</li>
-                                    <li>Business Analytics</li>
-                                    <li>Financial Management</li>
+                                    <li>Management Intelligence System</li>
+                                    <li>Financial Reporting, Statements, and Analysis</li>
+                                    <li>Marketing Management</li>
+                                    <li>Consumer Behaviour</li>
                                 </ul>
                             </div>
                             <div class="gae-module-card">
                                 <h4>Semester III - Marketing Specialisation</h4>
                                 <ul class="ac-list mt-0 mb-0 ps-3">
-                                    <li>Project Management</li>
-                                    <li>Digital Marketing</li>
-                                    <li>Integrated Marketing Communication</li>
+                                    <li>Strategic Management</li>
+                                    <li>Organizational Behaviour</li>
                                     <li>Product and Brand Management</li>
+                                    <li>Sales Management</li>
+                                    <li>Services Marketing</li>
                                     <li>Project Work</li>
                                 </ul>
                             </div>
                             <div class="gae-module-card">
-                                <h4>Elective</h4>
+                                <h4>Semester IV - Advanced Marketing and Global Strategy</h4>
                                 <ul class="ac-list mt-0 mb-0 ps-3">
-                                    <li>Business Ethics and Corporate Social Responsibility</li>
-                                    <li>Marketing of Financial Services</li>
-                                    <li>Social Media Marketing</li>
+                                    <li>Organizational Strategy in a Global Environment</li>
+                                    <li>International Marketing</li>
+                                    <li>Advanced Marketing Analytics - LAB (Credits = 3+1)</li>
+                                    <li>Digital and Social Media Marketing - LAB (Credits = 3+1)</li>
                                 </ul>
                             </div>
                         </div>
@@ -373,7 +373,7 @@
                         <span>What subjects are covered in the marketing curriculum?</span>
                         <svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                     </button>
-                    <div class="faq-a"><p>The main subjects included are marketing management, digital marketing, integrated marketing communication, product and brand management, and business analytics.</p></div>
+                    <div class="faq-a"><p>The main subjects included are marketing management, consumer behaviour, product and brand management, sales management, services marketing, international marketing, and digital and social media marketing.</p></div>
                 </div>
 
                 <div class="faq-item">
@@ -397,7 +397,7 @@
                         <span>Does the programme include digital marketing?</span>
                         <svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                     </button>
-                    <div class="faq-a"><p>Yes, Digital Marketing is one of the important subjects in Semester III.</p></div>
+                    <div class="faq-a"><p>Yes, Digital and Social Media Marketing is one of the important subjects in Semester IV.</p></div>
                 </div>
 
                 <div class="faq-item">

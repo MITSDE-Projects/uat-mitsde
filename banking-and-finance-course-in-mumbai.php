@@ -78,7 +78,7 @@
           "name": "What subjects are covered in the programme?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Financial management, corporate finance, security analysis, portfolio management and business analytics."
+            "text": "Financial management, financial markets and services, bank operations management, credit administration, international finance, merchant banking, and fintech and digital banking."
           }
         },
         {
@@ -188,7 +188,7 @@
 
             <h2 class="section-heading">Explore Banking and Finance Courses in Mumbai</h2>
             <p>MIT School of Distance Education (MIT SDE), part of MAEER's MIT Pune and established in 2008, offers a PGDM in Financial Services Management. Sectors like banking, insurance, mutual funds and financial markets have high demand for professionals who understand money, time and risk.</p>
-            <p>This <strong>banking and financial services course</strong> mainly includes concepts like financial management, corporate finance, portfolio management and business analytics for building knowledge relevant to the BFSI sector. For <strong>banking and finance courses in Mumbai</strong>, learners can enquire about this distance learning programme.</p>
+            <p>This <strong>banking and financial services course</strong> mainly includes concepts like financial management, financial markets and services, bank operations and digital banking for building knowledge relevant to the BFSI sector. For <strong>banking and finance courses in Mumbai</strong>, learners can enquire about this distance learning programme.</p>
 
             <h2 class="section-heading">PGDM in Financial Services - Course Details</h2>
             <div class="tbl-wrap">
@@ -223,17 +223,17 @@
 
             <h2 class="section-heading">Why Choose MIT SDE for Banking and Finance Courses in Mumbai?</h2>
             <ul class="ac-list text-dark">
-                <li><strong>Comprehensive curriculum:</strong> financial management, corporate finance and portfolio management.</li>
+                <li><strong>Comprehensive curriculum:</strong> financial management, bank operations and international finance.</li>
                 <li><strong>Banking and investment knowledge:</strong> financial services and investments.</li>
                 <li><strong>Business and analytical skills:</strong> analytics and decision-making.</li>
-                <li><strong>Industry-relevant subjects:</strong> strategic cost management.</li>
+                <li><strong>Industry-relevant subjects:</strong> credit administration, merchant banking, and fintech and digital banking.</li>
                 <li><strong>Flexible learning:</strong> distance learning with academic support.</li>
             </ul>
 
         </div>
     </section>
 
-    <!-- Course Modules — same pgcs-* / gae-module-* pattern as marketing-management-course-in-mumbai.php (4 cards, Elective separate) -->
+    <!-- Course Modules — same pgcs-* / gae-module-* pattern as marketing-management-course-in-mumbai.php (4 semester cards) -->
     <section class="pgcs-section" id="curriculum">
         <div class="container">
             <div class="pgcs-bg-wrap">
@@ -246,41 +246,41 @@
                             <div class="gae-module-card">
                                 <h4>Semester I - Management Fundamentals</h4>
                                 <ul class="ac-list mt-0 mb-0 ps-3">
-                                    <li>Principles of Management</li>
-                                    <li>Indian Economy and Policy</li>
-                                    <li>Business Communication</li>
+                                    <li>Foundations of Business Management</li>
+                                    <li>Managerial Economics</li>
                                     <li>Accounting for Managers</li>
-                                    <li>Marketing Management</li>
-                                    <li>Legal and Business Environment (Micro and Macro)</li>
+                                    <li>Managerial Communication - LAB (Credits = 2+2)</li>
+                                    <li>Leading People and Organization</li>
                                 </ul>
                             </div>
                             <div class="gae-module-card">
                                 <h4>Semester II - Financial and Business Management</h4>
                                 <ul class="ac-list mt-0 mb-0 ps-3">
-                                    <li>Management Information System</li>
-                                    <li>Human Resource Management</li>
                                     <li>Research Methodology and Management Decision</li>
-                                    <li>Strategic Management</li>
-                                    <li>Business Analytics</li>
+                                    <li>Management Intelligence System</li>
+                                    <li>Financial Reporting, Statements, and Analysis</li>
                                     <li>Financial Management</li>
+                                    <li>Financial Markets and Services</li>
                                 </ul>
                             </div>
                             <div class="gae-module-card">
                                 <h4>Semester III - Financial Services Specialisation</h4>
                                 <ul class="ac-list mt-0 mb-0 ps-3">
-                                    <li>Project Management</li>
-                                    <li>Strategic Cost Management</li>
-                                    <li>Security Analysis and Portfolio Management</li>
-                                    <li>Corporate Finance</li>
+                                    <li>Strategic Management</li>
+                                    <li>Organizational Behaviour</li>
+                                    <li>Bank Operations Management</li>
+                                    <li>Strategic Management in Banking and Financial Services</li>
+                                    <li>Credit Administration</li>
                                     <li>Project Work</li>
                                 </ul>
                             </div>
                             <div class="gae-module-card">
-                                <h4>Elective - Select Any One</h4>
+                                <h4>Semester IV - Global Finance and Digital Banking</h4>
                                 <ul class="ac-list mt-0 mb-0 ps-3">
-                                    <li>Business Ethics and Corporate Social Responsibility</li>
-                                    <li>Marketing of Financial Services</li>
-                                    <li>Social Media Marketing</li>
+                                    <li>Organizational Strategy in a Global Environment</li>
+                                    <li>Fintech and Digital Banking - LAB (Credits = 3+1)</li>
+                                    <li>International Finance</li>
+                                    <li>Merchant Banking and Financial Services</li>
                                 </ul>
                             </div>
                         </div>
@@ -399,7 +399,7 @@
                         <span>What subjects are covered in the programme?</span>
                         <svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                     </button>
-                    <div class="faq-a"><p>Financial management, corporate finance, security analysis, portfolio management and business analytics.</p></div>
+                    <div class="faq-a"><p>Financial management, financial markets and services, bank operations management, credit administration, international finance, merchant banking, and fintech and digital banking.</p></div>
                 </div>
 
                 <div class="faq-item">

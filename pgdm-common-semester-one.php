@@ -3,7 +3,7 @@
         <div class="pgcs-left">
             <span class="pgcs-tag"><span class="pgcs-tag-inner">Semester 1</span></span>
             <ul class="pgcs-course-list">
-                <li>Financial Reporting and Analysis (S1F01)</li>
+                <li>Foundations of Business Management (S1F01)</li>
                 <li>Managerial Economics (S1C10)</li>
                 <li>Accounting for Managers (S1C15)</li>
                 <li>Managerial Communication - LAB (Credits = 2+2) (S1C14)</li>
