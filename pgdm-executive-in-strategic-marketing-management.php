@@ -298,7 +298,7 @@
 
     <!-- Pedagogy section -->
 
-    <?php include "pgdm-common-unique-pedagogy.php" ?>
+    <?php include "pgdm-common-pedagogy-new.php" ?>
 
     <!-- Learning Section -->
 

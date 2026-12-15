@@ -14,7 +14,7 @@
 
     <!-- CANONICAL TAG -->
 
-    <link rel="canonical" href="https://mitsde.com/post-graduate-cetificate-in-digital-marketing" />
+    <link rel="canonical" href="https://mitsde.com/post-graduate-certificate-in-digital-marketing" />
 
     <!-- CANONICAL TAG -->
 
@@ -22,7 +22,7 @@
 
     <meta property="og:title" content="Digital Marketing Courses Online | Distance PG course in Digital Marketing">
     <meta property="og:site_name" content="MIT School of Distance Education">
-    <meta property="og:url" content="https://mitsde.com/post-graduate-cetificate-in-digital-marketing">
+    <meta property="og:url" content="https://mitsde.com/post-graduate-certificate-in-digital-marketing">
     <meta property="og:description"
         content="1-year PG Certificate in Digital Marketing to upgrade your career. Learn latest trends, hands on DM tools and strategies to stay ahead in the game.">
     <meta property="og:type" content="website">
@@ -51,7 +51,7 @@
         },
         "offers": {
             "@type": "Offer",
-            "url": "https://mitsde.com/post-graduate-cetificate-in-digital-marketing",
+            "url": "https://mitsde.com/post-graduate-certificate-in-digital-marketing",
             "priceCurrency": "INR",
             "price": "64000",
             "priceValidUntil": "2025-12-31",
@@ -89,7 +89,7 @@
       "@type": "ListItem",
       "position": 3,
       "name": "PGCM Digital Marketing",
-      "item": "https://mitsde.com/post-graduate-cetificate-in-digital-marketing"
+      "item": "https://mitsde.com/post-graduate-certificate-in-digital-marketing"
     }
   ]
 }

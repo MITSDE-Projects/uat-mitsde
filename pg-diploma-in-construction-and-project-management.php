@@ -8,7 +8,7 @@
 
     <title>Top Online PGDM Construction & Project Management Course | MITSDE 2026</title>
 
-    <meta name="description" content="Enroll in MITSDEâ€™s PG Diploma in Project and Construction Management. Gain practical skills and industry knowledge to manage construction projects successfully." />
+    <meta name="description" content="Enroll in MITSDE's PG Diploma in Project and Construction Management. Gain practical skills and industry knowledge to manage construction projects successfully." />
 
     <meta name="keywords" content="pgdm in construction project management in India, post graduate diploma in construction project management, project management courses distance learning india, online pgdm in construction project management, distance pgdm in construction project management, pg diploma course in construction management, pgdm in construction management" />
 
@@ -21,7 +21,7 @@
     <meta property="og:title" content="Top Online PGDM Construction & Project Management Course | MITSDE 2026">
     <meta property="og:site_name" content="MIT School of Distance Education">
     <meta property="og:url" content="https://mitsde.com/pg-diploma-in-construction-and-project-management">
-    <meta property="og:description" content="Enroll in MITSDEâ€™s PG Diploma in Project and Construction Management. Gain practical skills and industry knowledge to manage construction projects successfully.">
+    <meta property="og:description" content="Enroll in MITSDE's PG Diploma in Project and Construction Management. Gain practical skills and industry knowledge to manage construction projects successfully.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://mitsde.com/assets-new/images/banner/construction-and-project-management.webp">
 
@@ -225,7 +225,7 @@
 
     <!-- Pedagogy section -->
 
-    <?php include "pgdm-common-unique-pedagogy.php"?>
+    <?php include "pgdm-common-pedagogy-new.php"?>
 
     <!-- Learning Section -->
 

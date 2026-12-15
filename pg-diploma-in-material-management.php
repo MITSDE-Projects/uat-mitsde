@@ -8,7 +8,7 @@
 
     <title>PGDM in Material Management Distance Learning | Online PGDM Material Management</title>
 
-    <meta name="description" content="Optimize your supply chain with MITSDE" />
+    <meta name="description" content="Optimize your supply chain with MITSDE's online PGDM in Material Management. Master inventory control, procurement, and logistics for cost-efficiency." />
 
     <meta name="keywords" content="pg diploma in material management distance education, post graduate diploma in material management India, Distance PG diploma in material management, diploma in material management in pune, PG certificate course in material management, pg diploma in material management distance, Online PGDM in material management" />
 
@@ -141,7 +141,7 @@
                 },
                 {
                     "@type": "Question",
-                    "name": "How is MITSDEâ€™s PGDM in Material Management different from other programs?",
+                    "name": "How is MITSDE's PGDM in Material Management different from other programs?",
                     "acceptedAnswer": {
                         "@type": "Answer",
                         "text": "MITSDE offers a flexible, industry-oriented curriculum, emphasizing practical skills in supply chain and inventory management, making it an excellent choice for working professionals."
@@ -184,7 +184,7 @@
                     "name": "How can I apply for the PGDM in Material Management at MITSDE?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "To apply for MITSDEâ€™s PGDM in Material Management, you can visit their official website, fill out the application form, and submit the required documents."
+                        "text": "To apply for MITSDE's PGDM in Material Management, you can visit their official website, fill out the application form, and submit the required documents."
                     }
                 },
                 {
@@ -192,7 +192,7 @@
                     "name": "What is the eligibility for PGDM in Material Management?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "The eligibility for PGDM in Material Management generally includes having a bachelorâ€™s degree in any discipline, with some institutions requiring work experience for executive courses."
+                        "text": "The eligibility for PGDM in Material Management generally includes having a bachelor's degree in any discipline, with some institutions requiring work experience for executive courses."
                     }
                 }
             ]
@@ -332,7 +332,7 @@
 
     <!-- Pedagogy section -->
 
-    <?php include "pgdm-common-unique-pedagogy.php"?>
+    <?php include "pgdm-common-pedagogy-new.php"?>
 
     <!-- Learning Section -->
 

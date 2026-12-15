@@ -45,9 +45,7 @@
 
             "@type": "Product",
 
-            "name": "Distance PGDM in Logistics and Supply Chain Management | Online PG course in Logistics and Supply Chain
-
-            Management ",
+            "name": "Distance PGDM in Logistics and Supply Chain Management | Online PG course in Logistics and Supply Chain Management",
 
             "image": "https://mitsde.com/assets-new/images/course/pgdm/pg-diploma-in-supply-chain-management.jpg",
 
@@ -238,7 +236,7 @@
 
                     "@type": "Answer",
 
-                    "text": "Absolutely! MITSDEâ€™s supply chain management courses for working professionals are flexible and tailored to fit your busy schedule, allowing you to learn and grow without career interruptions."
+                    "text": "Absolutely! MITSDE's supply chain management courses for working professionals are flexible and tailored to fit your busy schedule, allowing you to learn and grow without career interruptions."
 
                 }
 
@@ -399,7 +397,7 @@
 
     <!-- Pedagogy section -->
 
-    <?php include "pgdm-common-unique-pedagogy.php"?>
+    <?php include "pgdm-common-pedagogy-new.php"?>
 
     <!-- Learning Section -->
 

@@ -41,8 +41,7 @@
         "@type": "Product",
         "name": "PGDM Executive in Information Technology (IT) Online | AICTE-Approved MITSDE",
         "image": "https://mitsde.com/assets-new/images/banner/information-technology.webp",
-        "description": "Boost your career with MITSDE’s 15-month AICTE-approved PGDM Executive in IT. Learn IT strategy, digital transformation, analytics & leadership online.
-",
+        "description": "Boost your career with MITSDE’s 15-month AICTE-approved PGDM Executive in IT. Learn IT strategy, digital transformation, analytics & leadership online.",
         "brand": {
             "@type": "Brand",
             "name": "MITSDE"

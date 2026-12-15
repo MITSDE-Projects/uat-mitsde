@@ -228,46 +228,21 @@
                 "name": "What is the duration of the course?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "The total duration of the course is divided as below:
-                    eLearning
-                    8 hours of excel program(eLearning)
-                    36 + hours of eLearning Financial Modelling and valuation
-                    Virtual instructor led training: 32 hours of virtual instructor led training on Financial Modelling and valuation.
-                    "
+                    "text": "The total duration of the course is divided as below: eLearning 8 hours of excel program(eLearning) 36 + hours of eLearning Financial Modelling and valuation Virtual instructor led training: 32 hours of virtual instructor led training on Financial Modelling and valuation."
                 }
             }, {
                 "@type": "Question",
                 "name": "What is the duration of the assessment and what will be the format? The assessment will include 2 sections:",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Section 1
-                    1 Hours
-                    10 Hands - on based MCQ(5 Marks Each = 50 Marks)
-                    Section 2
-                    1.5 Hours
-                    5 Hands - on questions(10 Marks Each = 50 Marks)
-                    Total Score: 100,
-                    Min Score
-                    for Qualification: 60 %
-                        Format: Mix of numerical,
-                    concept testing and
-                    case scenarios "
+                    "text": "Section 1 1 Hours 10 Hands - on based MCQ(5 Marks Each = 50 Marks) Section 2 1.5 Hours 5 Hands - on questions(10 Marks Each = 50 Marks) Total Score: 100, Min Score for Qualification: 60 % Format: Mix of numerical, concept testing and case scenarios"
                 }
             }, {
                 "@type": "Question",
                 "name": "I am a fresher and have recently completed my graduation. Can I apply for your course? Yes, you can apply for the course. Anyone from the following background can learn Financial Modelling and Valuation:",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Finance professionals working in investment banking and equity research
-                    Finance managers
-                    Corporate finance,
-                    private equity and M & A professionals
-                    CA,
-                    FRM,
-                    MBA finance,
-                    CFA course candidates
-                    Self - employed finance professionals
-                    Graduates "
+                    "text": "Finance professionals working in investment banking and equity research Finance managers Corporate finance, private equity and M & A professionals CA, FRM, MBA finance, CFA course candidates Self - employed finance professionals Graduates"
                 }
             }, {
                 "@type": "Question",
@@ -309,28 +284,14 @@
                 "name": "What is the course coverage?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Best practices
-                    Structuring and designing models
-                    Sector - specific working of revenue and expense
-                    Understanding various possible ways to compute different line items forming part of financial statements
-                    Tax calculation
-                    Integrating financial statements to present a cohesive output
-                    building macros
-                    Various approaches to valuation and how to apply them
-                    Presentation of output in an appealing as well as meaningful manner "
+                    "text": "Best practices Structuring and designing models Sector - specific working of revenue and expense Understanding various possible ways to compute different line items forming part of financial statements Tax calculation Integrating financial statements to present a cohesive output building macros Various approaches to valuation and how to apply them Presentation of output in an appealing as well as meaningful manner"
                 }
             }, {
                 "@type": "Question",
                 "name": "What are various job roles I can explore after completing this course? Below are some roles/profiles in which you can apply for the Job after completing the course:",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Investment Banking Analyst
-                    Equity Research Analyst
-                    Financial planning Analyst
-                    Credit Analyst
-                    Corporate Finance
-                    Financial Analyst
-                    Project Finance "
+                    "text": "Investment Banking Analyst Equity Research Analyst Financial planning Analyst Credit Analyst Corporate Finance Financial Analyst Project Finance"
                 }
             }, {
                 "@type": "Question",
@@ -492,7 +453,7 @@
 
     <!-- Pedagogy section -->
 
-    <?php include "pgdm-common-unique-pedagogy.php"?>
+    <?php include "pgdm-common-pedagogy-new.php"?>
 
     <!-- Learning Section -->
 

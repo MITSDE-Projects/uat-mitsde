@@ -8,7 +8,6 @@
     <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
 
     <title>Academic Programs & Learning Resources | MIT SDE</title>
-    <meta name="robots" content="noindex, nofollow">
 
     <meta name="description" content="MITSDE - Academic" />
     <meta name="keywords"

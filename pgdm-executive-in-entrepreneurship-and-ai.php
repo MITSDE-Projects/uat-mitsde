@@ -192,7 +192,7 @@
   },{
     "@type": "Question",
     "name": "Who is eligible?",
-    "acceptedAnswer": { "@type": "Answer", "text": "Any graduate with at least 1 year of work experience." }
+    "acceptedAnswer": { "@type": "Answer", "text": "Any graduate" }
   },{
     "@type": "Question",
     "name": "How are sessions delivered, and what is the time commitment?",
@@ -346,7 +346,7 @@
                             <div class="program-feature">
                                 <p>Eligibility</p>
                                 <span>Any graduate</span>
-                                <small>with at least 1 year of work experience</small>
+                                <!-- <small>with at least 1 year of work experience</small> -->
                             </div>
                         </li>
                         <li>
@@ -396,13 +396,13 @@
             </h2>
 
             <ul class="ac-list text-dark dms-usp-list">
-                <li>The only programme in India where students graduate as startup founders</li>
+                <li>Build and launch your startup during the programme.</li>
                 <li>Hands-on, experiential learning module</li>
                 <li>Learn directly from founders, VCs, entrepreneurs and startup leaders</li>
                 <li>2 international immersions – Dubai and China</li>
                 <li>1:1 mentoring to help build successful startups</li>
                 <li>Pitch directly to leading VCs and investors</li>
-                <li>Guaranteed grants per startup</li>
+                <li>Access to grant and funding support</li>
             </ul>
         </div>
     </section>
@@ -427,9 +427,9 @@
             <div class="eai-who">
                 <div class="eai-who-item"><img src="assets-new/images/entrepreneurship-and-ai/icons/icon-1.webp" alt="" /><h3>Aspiring<br> Founders</h3></div>
                 <div class="eai-who-item"><img src="assets-new/images/entrepreneurship-and-ai/icons/icon-2.webp" alt="" /><h3>Family Business<br> Successors</h3></div>
-                <div class="eai-who-item"><img src="assets-new/images/entrepreneurship-and-ai/icons/icon-3.webp" alt="" /><h3>Failed<br> Founders</h3></div>
+                <div class="eai-who-item"><img src="assets-new/images/entrepreneurship-and-ai/icons/icon-3.webp" alt="" /><h3>Second-time<br> Founders</h3></div>
                 <div class="eai-who-item"><img src="assets-new/images/entrepreneurship-and-ai/icons/icon-4.webp" alt="" /><h3>Working Professionals<br> Looking for a Career Switch</h3></div>
-                <div class="eai-who-item"><img src="assets-new/images/entrepreneurship-and-ai/icons/icon-5.webp" alt="" /><h3>Startup<br> Enthusiasts</h3></div>
+                <div class="eai-who-item"><img src="assets-new/images/entrepreneurship-and-ai/icons/icon-5.webp" alt="" /><h3>Ex-Servicemen <br> and Veteran Entrepreneurs</h3></div>
             </div>
         </div>
     </section>
@@ -662,7 +662,7 @@
                     <div class="fs-left">
                         <p>The total programme fee is </p>
                         <h3 class="fs-main-amount">INR 8,50,000/-</h3>
-                        <p>with no additional fees. <br>(Academic ₹6,50,000 + International Immersions (Dubai + China) ₹2,00,000)</p>
+                        <p>with no additional fees. <br>(Tuition Fees ₹6,50,000 + International Immersions (Dubai + China) ₹2,00,000)</p>
                         <a href="#" data-bs-toggle="modal" data-bs-target="#eqModal" class="btn-fs-dark">Talk to our expert</a>
 
                         <div class="fs-scholarship">
@@ -684,15 +684,16 @@
                                 <ul class="fs-fee-list">
                                     <li><strong>Option 1:</strong> 50% before Semester 1 ends · 50% before Semester 2 ends</li>
                                     <li><strong>Option 2:</strong> 100% divided equally across 12 months</li>
+                                    <li><strong>Option 3:</strong> 25% at the start of the course · 50% by end of Semester 1 · 25% by end of Semester 2</li>
                                 </ul>
                             </div>
 
-                            <div class="fs-info-card">
+                            <!-- <div class="fs-info-card">
                                 <p class="fs-card-label">Payment Options</p>
                                 <ul class="fs-fee-list">
                                     <li><strong>Option 3:</strong> 25% at the start of the course · 50% by end of Semester 1 · 25% by end of Semester 2</li>
                                 </ul>
-                            </div>
+                            </div> -->
 
                             <div class="fs-info-card">
                                 <p class="fs-card-label">Course fee – Lumpsum</p>
@@ -740,13 +741,10 @@
                 <li>Entrepreneur</li>
                 <li>Startup Consultant</li>
                 <li>Product Lead</li>
-                <li>VC Analyst</li>
-                <li>Venture Capitalist</li>
-                <li>Angel Investor</li>
                 <li>Startup Leader</li>
                 <li>Growth Manager</li>
             </ul>
-            <p class="text-dark mb-1"><strong>Career Support:</strong> Mock interviews, LinkedIn personal branding and personality development.</p>
+            <p class="text-dark mb-1"><strong>Career Support:</strong> Incubation, Investor Introductions, Legal and CA Support, Go-to-Market Support, Demo Day, and Personality Development.</p>
             <p class="text-dark mb-0"><strong>Mentorship and Internships:</strong> Mentorship from industry leaders, plus selective internships with founders for high performers.</p>
         </div>
     </section>
@@ -788,7 +786,7 @@
 
             <div class="eai-grid eai-grid-3">
                 <div class="eai-card"><i class="fa-solid fa-plane-departure"></i><h3>International immersions in Dubai and China</h3></div>
-                <div class="eai-card"><i class="fa-solid fa-tags"></i><h3>Priced almost 50% lower than competing programmes</h3></div>
+                <div class="eai-card"><i class="fa-solid fa-tags"></i><h3>High-value learning with reduced financial risk</h3></div>
                 <div class="eai-card"><i class="fa-solid fa-hand-holding-dollar"></i><h3>Access to pitch directly to investors</h3></div>
             </div>
         </div>
@@ -843,7 +841,7 @@
                 <?php
                 $eai_faq = [
                     ['What is the duration of the programme?', '15 months: 9 months of live sessions, a 3-month Capstone Project and 3 months of mentorship.'],
-                    ['Who is eligible?', 'Any graduate with at least 1 year of work experience.'],
+                    ['Who is eligible?', 'Any graduate'],
                     ['How are sessions delivered, and what is the time commitment?', 'Sessions are online, and the programme needs about 16 hours per week.'],
                     ['Will I get mentor access?', 'Yes. Learners get 1:1 mentoring from industry leaders to help build their startups.'],
                     ['What learning resources are provided?', 'PPTs, e-books, case studies, guest lectures and community access.'],
