@@ -154,7 +154,8 @@ else $nav_active = '';
         </div>
     </nav>
 
-    <!-- Mobile/tablet (≤991px): round call button left of the hamburger -->
+    <!-- Tablet (577–991px): Apply Now + round call button left of the hamburger. Mobile uses .mobile-cta-bar -->
+    <button type="button" class="nav-apply-btn" data-bs-toggle="modal" data-bs-target="#eqModal">Apply Now</button>
     <a href="tel:+919112207207" class="nav-call-btn" aria-label="Call now: 9112-207-207">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24 11.36 11.36 0 0 0 3.58.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
     </a>
@@ -164,6 +165,12 @@ else $nav_active = '';
     </button>
 </header>
 </div><!-- /.navbar-wrap -->
+
+<!-- Mobile (≤576px): fixed bottom bar -->
+<div class="mobile-cta-bar">
+    <a href="tel:+919112207207" class="mobile-cta-call" aria-label="Call now: 9112-207-207"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24 11.36 11.36 0 0 0 3.58.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>Call Now</a>
+    <button type="button" class="mobile-cta-apply" data-bs-toggle="modal" data-bs-target="#eqModal">Apply Now</button>
+</div>
 
 <!-- ── Mega dropdown ── -->
 <div class="mega-dd" id="megaDD" aria-hidden="true">

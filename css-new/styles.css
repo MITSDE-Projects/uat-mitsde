@@ -259,6 +259,8 @@ a { text-decoration: none; }
 
 /* Round call button next to the hamburger — mobile/tablet only */
 .nav-call-btn { display: none; }
+/* Apply Now outside the hamburger: in the navbar on tablet, bottom bar on mobile */
+.nav-apply-btn, .mobile-cta-bar { display: none; }
 
 /* ═══════════════════════════════════════════
    HERO SECTION
@@ -577,13 +579,26 @@ a { text-decoration: none; }
         justify-content: center;
         width: 36px;
         height: 36px;
-        margin-left: auto;      /* push next to the hamburger (navbar is space-between) */
-        margin-right: 12px;
+        margin: 0 12px;
         border-radius: 50%;
         background: #1f1f1f;   /* black approved by DM team */
         color: var(--white);
         flex-shrink: 0;
     }
+    .nav-apply-btn {
+        display: inline-block;
+        margin-left: auto;      /* push the button group next to the hamburger (navbar is space-between) */
+        padding: 0.5rem 1.2rem;
+        border: none;
+        border-radius: 20px;
+        background: var(--primary-orange);
+        color: var(--white);
+        font-size: 0.95rem;
+        font-weight: 600;
+        line-height: 1.25;
+        white-space: nowrap;
+    }
+    .nav-apply-btn:hover { background: #1f1f1f; }
     .nav-call-btn svg { width: 18px; height: 18px; }
     .nav-call-btn:hover { background: var(--primary-orange); color: var(--white); }
 
@@ -618,6 +633,48 @@ a { text-decoration: none; }
     .mobile-menu a.active, .mobile-menu a.dd-open { color: var(--primary-orange); }
     .mobile-menu-actions { display: flex; gap: 0.75rem; margin-top: 1rem; }
     .mobile-menu-actions .btn-outline { flex: 1; text-align: center; }
+    /* Login is an <a>: the menu-link rules above removed its bottom border */
+    .mobile-menu .mobile-menu-actions .btn-outline { border: 1px solid var(--text-dark); font-size: 14px; }
+}
+
+/* Mobile bottom bar: Call + Apply (replaces the navbar buttons, no room there) */
+@media (max-width: 576px) {
+    :root { --cta-bar-h: calc(60px + env(safe-area-inset-bottom, 0px)); }
+    .nav-apply-btn, .nav-call-btn { display: none; }
+    .mobile-cta-bar {
+        display: flex;
+        gap: 10px;
+        position: fixed;
+        left: 0; right: 0; bottom: 0;
+        z-index: 95;            /* below the navbar, menus and modals */
+        height: var(--cta-bar-h);
+        padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
+        background: var(--white);
+        box-shadow: 0 -4px 14px rgba(0,0,0,0.12);
+    }
+    .mobile-cta-call, .mobile-cta-apply {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        border: none;
+        border-radius: 30px;
+        color: var(--white);
+        font-size: 1rem;
+        font-weight: 600;
+        text-decoration: none;
+    }
+    .mobile-cta-call { background: #1f1f1f; }
+    .mobile-cta-call svg { width: 18px; height: 18px; }
+    .mobile-cta-apply { background: var(--primary-orange); }
+    body { padding-bottom: var(--cta-bar-h); }      /* keep the footer end visible */
+    body:has(.mobile-menu.open) .mobile-cta-bar { display: none; }
+    /* Third-party chatbot launcher: lift above the bar */
+    body #__eedivChatMain #eeChatContainer.vidya-gpt-layout #__eechatIcon,
+    body #__eedivChatMain #eeChatContainer #__eechatIcon { bottom: calc(var(--cta-bar-h) + 14px) !important; }
+    /* ...and hide it while a form popup is open (it covered the fields) */
+    body.modal-open #__eedivChatMain #eeChatContainer #__eechatIcon { visibility: hidden !important; }
 }
 
 /* Mobile (≤768px) */
