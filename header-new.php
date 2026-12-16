@@ -107,7 +107,9 @@ else $nav_active = '';
 </a>
 <header class="navbar">
     <div class="logo-container">
+        <a href="./">
         <img class="logo-mitindia" src="assets-new/images/mit-india-logo.webp" alt="MIT India - Maharashtra Institute of Technology" />
+        </a>
         <!-- <span class="logo-divider" aria-hidden="true"></span> -->
         <a href="./">
         <img class="logo-mitsde" src="assets-new/images/logo_mitsde.png" alt="MIT School of Distance Education" />
