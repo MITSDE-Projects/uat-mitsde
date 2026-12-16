@@ -44,7 +44,7 @@
             "@type": "Offer",
             "url": "https://mitsde.com/lean-six-sigma-green-black-belt",
             "priceCurrency": "INR",
-            "price": "45000",
+            "price": "46000",
             "priceValidUntil": "2026-12-31",
             "availability": "https://schema.org/InStock",
             "itemCondition": "https://schema.org/NewCondition"
@@ -120,8 +120,8 @@
                         </li>
                         <li>
                             <div class="program-feature">
-                                <p>Program Fee <small>(incl. GST)</small></p>
-                                <span>₹ 45,000/-</span>
+                                <p>Program Fee (incl. GST)</p>
+                                <span>₹ 46,610/-<small>(Discount - ₹ 610/-)</small></span>
                             </div>
                         </li>
                         <li class="enquiry-btn-wrap">
@@ -435,7 +435,8 @@
                 <div class="fs-card">
                     <div class="fs-left">
                         <p>Full course fee</p>
-                        <h3 class="fs-main-amount">INR 45,000/-</h3>
+                        <h3 class="fs-main-amount">INR 46,610/-</h3>
+                        <p>(Discount - ₹ 610/-)</p>
                         <p>Inclusive of all taxes</p>
                         <a href="#" data-bs-toggle="modal" data-bs-target="#eqModal" class="btn-fs-dark">Talk to our expert</a>
                     </div>

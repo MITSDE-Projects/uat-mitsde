@@ -90,7 +90,7 @@
           <span class="text-orange">Career Acceleration</span><br />for Working
           Professionals
         </h2>
-        <button class="btn-primary" id="blueprint-btn">
+        <button type="button" class="btn-primary" id="blueprint-btn" onclick="document.getElementById('ai-quiz').scrollIntoView({ behavior: 'smooth' })">
           Get AI-Curated Career Acceleration Blueprint
         </button>
 
@@ -347,7 +347,7 @@
   </section>
 
   <!-- ── Section: AI Quiz – Not Sure What's Next ── -->
-  <section class="ai-quiz-section">
+  <section class="ai-quiz-section" id="ai-quiz">
     <div class="container">
       <div class="quiz-layout">
 
