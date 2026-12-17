@@ -266,7 +266,7 @@
 
     </div>
     <div class="container">
-      <p class="sf-copyright">© 2026 MIT School of Distance Education. All rights reserved. <em>Designed for growth.
+      <p class="sf-copyright">© <?php echo date('Y'); ?> MIT School of Distance Education. All rights reserved. <em>Designed for growth.
           Powered by AI.</em></p>
     </div>
   </div><!-- /sf-programs -->

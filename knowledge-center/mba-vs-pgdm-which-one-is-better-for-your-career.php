@@ -227,7 +227,7 @@
 
             <!-- Heading -->
 
-            <h2 class="section-heading">MBA vs PGDM - Which One is Better for Your Career in 2026?</h2>
+            <h2 class="section-heading">MBA vs PGDM - Which One is Better for Your Career in <?php echo date('Y'); ?>?</h2>
 
             <p>
                 Choosing between an MBA and a PGDM can be confusing when planning your business career. Both are
@@ -236,7 +236,7 @@
             </p>
 
             <p>
-                So, PGDM or MBA—which is better for you in 2025? Let's break it down to help you decide.
+                So, PGDM or MBA—which is better for you in <?php echo date('Y'); ?>? Let's break it down to help you decide.
             </p>
 
             <div class="wic-grid">
