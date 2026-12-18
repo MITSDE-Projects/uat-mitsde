@@ -196,7 +196,7 @@
   },{
     "@type": "Question",
     "name": "How are sessions delivered, and what is the time commitment?",
-    "acceptedAnswer": { "@type": "Answer", "text": "Sessions are online, and the programme needs about 16 hours per week." }
+    "acceptedAnswer": { "@type": "Answer", "text": "Sessions follow a blended learning format, and the programme needs about 16 hours per week." }
   },{
     "@type": "Question",
     "name": "Will I get mentor access?",
@@ -352,7 +352,7 @@
                         <li>
                             <div class="program-feature">
                                 <p>Format</p>
-                                <span>Online</span>
+                                <span>Blended Learning</span>
                                 <small>about 16 hours per week</small>
                             </div>
                         </li>
@@ -842,7 +842,7 @@
                 $eai_faq = [
                     ['What is the duration of the programme?', '15 months: 9 months of live sessions, a 3-month Capstone Project and 3 months of mentorship.'],
                     ['Who is eligible?', 'Any graduate'],
-                    ['How are sessions delivered, and what is the time commitment?', 'Sessions are online, and the programme needs about 16 hours per week.'],
+                    ['How are sessions delivered, and what is the time commitment?', 'Sessions follow a blended learning format, and the programme needs about 16 hours per week.'],
                     ['Will I get mentor access?', 'Yes. Learners get 1:1 mentoring from industry leaders to help build their startups.'],
                     ['What learning resources are provided?', 'PPTs, e-books, case studies, guest lectures and community access.'],
                     ['What certificates will I receive?', 'The PGDM Executive certificate, an Entrelogy independent certificate and a Google Ads certificate.'],
