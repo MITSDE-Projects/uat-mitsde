@@ -493,13 +493,11 @@
                             <div class="faq-a" style="background: transparent;">
                                 <p class="text-dark">Career Opportunities Include:</p>
                                 <ul class="ac-list text-dark">
-                                    <li>Construction Project Manager</li>
-                                    <li>Project Planner</li>
-                                    <li>Construction Manager</li>
                                     <li>Project Coordinator</li>
-                                    <li>Cost Estimator / Quantity Surveyor</li>
-                                    <li>Infrastructure Project Manager</li>
-                                    <li>Project Resource Manager</li>
+                                    <li>Project Controls Engineer</li>
+                                    <li>Project Manager</li>
+                                    <li>Senior Project Manager</li>
+                                    <li>Planning Engineer</li>
                                 </ul>
                             </div>
                         </div>
@@ -619,7 +617,7 @@
                         </svg>
                     </button>
                     <div class="faq-a">
-                        <p>Graduates can pursue roles such as Facility Operation Specialist, Program Manager, Infrastructure Manager, Project Resource Manager, Operation Manager, and Infrastructure Administrator.</p>
+                        <p>Graduates can pursue roles such as Project Coordinator, Project Controls Engineer, Project Manager, Senior Project Manager, and Planning Engineer.</p>
                     </div>
                 </div>
 

@@ -602,10 +602,10 @@
                                 <ul class="ac-list text-dark">
                                     <li>Material Manager</li>
                                     <li>Procurement Manager</li>
-                                    <li>Inventory Manager</li>
+                                    <li>Demand Planning Analyst</li>
                                     <li>Supply Chain Manager</li>
                                     <li>Warehouse Operations Manager</li>
-                                    <li>Strategic Sourcing Manager</li>
+                                    <li>Category Manager (Procurement)</li>
                                     <li>Vendor Development Manager</li>
                                 </ul>
                             </div>
@@ -713,7 +713,7 @@
                         </svg>
                     </button>
                     <div class="faq-a">
-                        <p>Graduates can pursue roles such as Supply Chain Manager, Material Manager, Procurement Manager, Inventory Manager, Commodity Manager, Strategic Sourcing Manager, and Warehousing Manager.</p>
+                        <p>Graduates can pursue roles such as Supply Chain Manager, Material Manager, Procurement Manager, Demand Planning Analyst, Commodity Manager, Category Manager (Procurement), and Warehousing Manager.</p>
                     </div>
                 </div>
 

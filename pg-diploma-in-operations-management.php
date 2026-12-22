@@ -495,12 +495,12 @@
                             <div class="faq-a" style="background: transparent;">
                                 <p class="text-dark">Career Opportunities Include:</p>
                                 <ul class="ac-list text-dark">
-                                    <li>Purchasing Manager</li>
+                                    <li>Procurement Manager</li>
                                     <li>Plant Manager</li>
-                                    <li>Service Operations Director</li>
+                                    <li>Operations Manager</li>
                                     <li>Supply Chain Manager</li>
-                                    <li>Quality Control Officer</li>
-                                    <li>Warehouse Manager</li>
+                                    <li>Quality Assurance Analyst</li>
+                                    <li>Warehouse Operations Manager</li>
                                 </ul>
                             </div>
                         </div>
@@ -620,7 +620,7 @@
                         </svg>
                     </button>
                     <div class="faq-a">
-                        <p>Graduates can pursue roles such as Purchasing Manager, Plant Manager, Service Operations Director, Supply Chain Manager, Quality Control Officer, and Warehouse Manager, across industries like IT, Pharmaceutical, Petrochemical, Construction, and Automotive.</p>
+                        <p>Graduates can pursue roles such as Procurement Manager, Plant Manager, Operations Manager, Supply Chain Manager, Quality Assurance Analyst, and Warehouse Operations Manager, across industries like IT, Pharmaceutical, Petrochemical, Construction, and Automotive.</p>
                     </div>
                 </div>
 

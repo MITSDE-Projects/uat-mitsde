@@ -669,7 +669,7 @@
                                     <li>Logistics Manager</li>
                                     <li>Warehouse Operations Manager</li>
                                     <li>Procurement Manager</li>
-                                    <li>Inventory Control Manager</li>
+                                    <li>Demand Planning Analyst</li>
                                     <li>Supply Chain Analyst</li>
                                 </ul>
                             </div>
@@ -777,7 +777,7 @@
                         </svg>
                     </button>
                     <div class="faq-a">
-                        <p>Graduates can pursue roles such as Freight Manager, Dispatch Manager, Supply Chain Manager, Transportation Manager, Warehouse Operations Manager, Export Manager, Purchasing Manager, and International Logistics Manager.</p>
+                        <p>Graduates can pursue roles such as Freight Manager, Dispatch Manager, Supply Chain Manager, Transportation Manager, Warehouse Operations Manager, Export Manager, Procurement Manager, and International Logistics Manager.</p>
                     </div>
                 </div>
 

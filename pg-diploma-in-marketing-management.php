@@ -583,7 +583,7 @@
                                     <li>Marketing Manager</li>
                                     <li>Brand Manager</li>
                                     <li>Digital Marketing Manager</li>
-                                    <li>Market Research Analyst</li>
+                                    <li>Marketing Analyst</li>
                                     <li>Business Development Manager</li>
                                     <li>Marketing Analytics Manager</li>
                                 </ul>

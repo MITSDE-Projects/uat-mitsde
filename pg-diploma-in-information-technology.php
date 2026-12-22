@@ -674,10 +674,10 @@
                                 <ul class="ac-list text-dark">
                                     <li>IT Manager</li>
                                     <li>IT Project Manager</li>
-                                    <li>Cloud Computing Manager</li>
+                                    <li>Cloud Operations Manager</li>
                                     <li>Cybersecurity Manager</li>
                                     <li>IT Business Analyst</li>
-                                    <li>Database Manager</li>
+                                    <li>Data Engineer</li>
                                     <li>IT Infrastructure Manager</li>
                                 </ul>
                             </div>

@@ -156,7 +156,7 @@
                 "name": "What career roles can I pursue after completing this program?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Graduates can pursue roles such as Project Coordinator, Project Scheduler, Project Manager, Senior Project Manager, and Project Planner across industries like IT, Pharmaceutical, Petrochemical, Construction, and Automotive."
+                    "text": "Graduates can pursue roles such as Project Coordinator, Project Controls Engineer, Project Manager, Senior Project Manager, and Project Planner across industries like IT, Pharmaceutical, Petrochemical, Construction, and Automotive."
                 }
             }, {
                 "@type": "Question",
@@ -592,7 +592,7 @@
                                     Automotive in challenging roles namely: </p>
                                 <ul class="ac-list text-dark">
                                     <li>Project Coordinator</li>
-                                    <li>Project Scheduler</li>
+                                    <li>Project Controls Engineer</li>
                                     <li>Project Manager</li>
                                     <li>Senior Project Manager</li>
                                     <li>Project Planner</li>
@@ -715,7 +715,7 @@
                         </svg>
                     </button>
                     <div class="faq-a">
-                        <p>Graduates can pursue roles such as Project Coordinator, Project Scheduler, Project Manager, Senior Project Manager, and Project Planner across industries like IT, Pharmaceutical, Petrochemical, Construction, and Automotive.</p>
+                        <p>Graduates can pursue roles such as Project Coordinator, Project Controls Engineer, Project Manager, Senior Project Manager, and Project Planner across industries like IT, Pharmaceutical, Petrochemical, Construction, and Automotive.</p>
                     </div>
                 </div>
 

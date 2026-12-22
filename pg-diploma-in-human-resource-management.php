@@ -588,7 +588,7 @@
                                     <li>HR Operations Executive</li>
                                     <li>HR Manager</li>
                                     <li>Talent Acquisition Manager</li>
-                                    <li>HR Team Leader</li>
+                                    <li>HR Business Partner (HRBP)</li>
                                 </ul>
                             </div>
                         </div>

@@ -604,11 +604,11 @@
                             <div class="faq-a" style="background: transparent;">
                                 <p class="text-dark">Career Opportunities Include:</p>
                                 <ul class="ac-list text-dark">
-                                    <li>Banking Operations Manager</li>
+                                    <li>Branch Operations Manager</li>
                                     <li>Credit Manager</li>
                                     <li>Risk Manager</li>
-                                    <li>Financial Services Consultant</li>
-                                    <li>Investment Analyst</li>
+                                    <li>Wealth Manager</li>
+                                    <li>Equity Research Analyst</li>
                                     <li>Digital Banking Manager</li>
                                     <li>Relationship Manager</li>
                                 </ul>

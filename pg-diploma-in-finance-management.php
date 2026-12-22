@@ -721,7 +721,7 @@
                                 <ul class="ac-list text-dark">
                                     <li>Financial Analyst</li>
                                     <li>Finance Manager</li>
-                                    <li>Investment Analyst</li>
+                                    <li>Equity Research Analyst</li>
                                     <li>Credit Manager</li>
                                     <li>Portfolio Manager</li>
                                     <li>Corporate Finance Analyst</li>
