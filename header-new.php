@@ -64,7 +64,8 @@ if ($_slug === 'aboutMIT') $nav_active = 'about';
 elseif ($_slug === 'pgdm-executive-emba-dual-program') $nav_active = 'dual';
 elseif (strpos($_slug, 'executive-mba') !== false) $nav_active = 'growth';
 elseif (in_array($_slug, ['application-process','faq','refer-friend','industry-updates','knowledge-center','new-admission-form-payment']) || strpos($_path, '/knowledge-center/') !== false) $nav_active = 'getstarted';
-elseif (in_array($_slug, ['placement','academic','chat-with-support','learner-type-payment','sample-certificate','aicte-feedback-facility','mit-office-of-career-services','mocs-for-external-learner','student-mental-well-being-support','mocs-impact'])) $nav_active = 'learner';
+elseif ($_slug === 'academic') $nav_active = 'academic';
+elseif (in_array($_slug, ['placement','chat-with-support','learner-type-payment','sample-certificate','aicte-feedback-facility','mit-office-of-career-services','mocs-for-external-learner','student-mental-well-being-support','mocs-impact'])) $nav_active = 'learner';
 else $nav_active = '';
 /* if(isset($_POST['submitbtn']))
  {
@@ -127,6 +128,9 @@ else $nav_active = '';
                 <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
             </svg>
         </a>
+
+        <!-- Academic: own link since 2026-12-22 (was inside the Learner Assistance dropdown) -->
+        <a href="academic"<?php if ($nav_active === 'academic') echo ' class="active"'; ?>>Academic</a>
 
         <!-- Dual Acceleration Tracks hidden on 21-Dec-2026 (admissions closed) -->
         <!-- <a href="pgdm-executive-emba-dual-program"<?php if ($nav_active === 'dual') echo ' class="active"'; ?>>Dual Acceleration Tracks</a> -->
@@ -407,10 +411,6 @@ else $nav_active = '';
                 <a><span class="mega-cat-label">MIT office of career services</span></a>
             </div>
 
-            <div class="mega-cat" data-cat="la-academic">
-                <a href="academic"><span class="mega-cat-label">Academic</span></a>
-            </div>
-
             <div class="mega-cat" data-cat="la-support">
                 <a href="chat-with-support"><span class="mega-cat-label">Student Support</span></a>
             </div>
@@ -467,6 +467,9 @@ else $nav_active = '';
             <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
         </svg>
     </a>
+
+    <!-- Academic: own link since 2026-12-22 (was inside the Learner Assistance dropdown) -->
+    <a href="academic"<?php if ($nav_active === 'academic') echo ' class="active"'; ?>>Academic</a>
 
     <!-- Dual Acceleration Tracks hidden on 21-Dec-2026 (admissions closed) -->
     <!-- <a href="pgdm-executive-emba-dual-program"<?php if ($nav_active === 'dual') echo ' class="active"'; ?>>Dual Acceleration Tracks</a> -->
