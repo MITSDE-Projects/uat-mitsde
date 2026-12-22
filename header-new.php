@@ -127,7 +127,8 @@ else $nav_active = '';
             </svg>
         </a>
 
-        <a href="pgdm-executive-emba-dual-program"<?php if ($nav_active === 'dual') echo ' class="active"'; ?>>Dual Acceleration Tracks</a>
+        <!-- Dual Acceleration Tracks hidden on 21-Dec-2026 (admissions closed) -->
+        <!-- <a href="pgdm-executive-emba-dual-program"<?php if ($nav_active === 'dual') echo ' class="active"'; ?>>Dual Acceleration Tracks</a> -->
         <!-- Get Started trigger -->
         <a href="#" class="nav-dd-trigger<?php if ($nav_active === 'getstarted') echo ' active'; ?>" id="getStartedTrigger" aria-expanded="false" aria-haspopup="true">
             Get Started
@@ -466,7 +467,8 @@ else $nav_active = '';
         </svg>
     </a>
 
-    <a href="pgdm-executive-emba-dual-program"<?php if ($nav_active === 'dual') echo ' class="active"'; ?>>Dual Acceleration Tracks</a>
+    <!-- Dual Acceleration Tracks hidden on 21-Dec-2026 (admissions closed) -->
+    <!-- <a href="pgdm-executive-emba-dual-program"<?php if ($nav_active === 'dual') echo ' class="active"'; ?>>Dual Acceleration Tracks</a> -->
 
     <!-- Get Started trigger — opens #getStartedDD -->
     <a href="#" class="nav-dd-trigger<?php if ($nav_active === 'getstarted') echo ' active'; ?>" id="mobGetStartedTrigger" aria-expanded="false" aria-haspopup="true">

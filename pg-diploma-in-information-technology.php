@@ -670,15 +670,15 @@
                                 </svg>
                             </button>
                             <div class="faq-a" style="background: transparent;">
-                                <p class="text-dark">Upon completion of the course, you will be in demand in thriving
-                                    industries like Information Technology, Pharmaceutical, Petrochemical, Construction,
-                                    Automotive in challenging roles namely: </p>
+                                <p class="text-dark">Career Opportunities Include:</p>
                                 <ul class="ac-list text-dark">
-                                    <li>Project Coordinator</li>
-                                    <li>Project Scheduler</li>
-                                    <li>Project Manager</li>
-                                    <li>Senior Project Manager</li>
-                                    <li>Project Planner</li>
+                                    <li>IT Manager</li>
+                                    <li>IT Project Manager</li>
+                                    <li>Cloud Computing Manager</li>
+                                    <li>Cybersecurity Manager</li>
+                                    <li>IT Business Analyst</li>
+                                    <li>Database Manager</li>
+                                    <li>IT Infrastructure Manager</li>
                                 </ul>
                             </div>
                         </div>

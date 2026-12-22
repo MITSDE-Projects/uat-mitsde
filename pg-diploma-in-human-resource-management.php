@@ -582,15 +582,13 @@
                                 </svg>
                             </button>
                             <div class="faq-a" style="background: transparent;">
-                                <p class="text-dark">Upon completion of the course, you will be in demand in thriving
-                                    industries like Information Technology, Pharmaceutical, Petrochemical, Construction,
-                                    Automotive in challenging roles namely: </p>
+                                <p class="text-dark">Career Opportunities Include:</p>
                                 <ul class="ac-list text-dark">
-                                    <li>Project Coordinator</li>
-                                    <li>Project Scheduler</li>
-                                    <li>Project Manager</li>
-                                    <li>Senior Project Manager</li>
-                                    <li>Project Planner</li>
+                                    <li>HR Executive / HR Generalist</li>
+                                    <li>HR Operations Executive</li>
+                                    <li>HR Manager</li>
+                                    <li>Talent Acquisition Manager</li>
+                                    <li>HR Team Leader</li>
                                 </ul>
                             </div>
                         </div>

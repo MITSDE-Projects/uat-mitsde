@@ -303,10 +303,12 @@ if ($result['status'] == 1) {
                 <!-- first end  -->
 
                 <!-- second nav -->
+                <!-- Dual Program hidden on 21-Dec-2026 (admissions closed)
                 <li class="nav-item firstNav">
                     <a class="nav-link" style="width: max-content;" href="pgdm-executive-emba-dual-program">Dual
                         Program</a>
                 </li>
+                -->
 
                 <!-- second nav  end-->
 

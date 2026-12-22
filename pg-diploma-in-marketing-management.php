@@ -578,15 +578,14 @@
                                 </svg>
                             </button>
                             <div class="faq-a" style="background: transparent;">
-                                <p class="text-dark">Upon completion of the course, you will be in demand in thriving
-                                    industries like Information Technology, Pharmaceutical, Petrochemical, Construction,
-                                    Automotive in challenging roles namely: </p>
+                                <p class="text-dark">Career Opportunities Include:</p>
                                 <ul class="ac-list text-dark">
-                                    <li>Project Coordinator</li>
-                                    <li>Project Scheduler</li>
-                                    <li>Project Manager</li>
-                                    <li>Senior Project Manager</li>
-                                    <li>Project Planner</li>
+                                    <li>Marketing Manager</li>
+                                    <li>Brand Manager</li>
+                                    <li>Digital Marketing Manager</li>
+                                    <li>Market Research Analyst</li>
+                                    <li>Business Development Manager</li>
+                                    <li>Marketing Analytics Manager</li>
                                 </ul>
                             </div>
                         </div>

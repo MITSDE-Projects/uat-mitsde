@@ -592,21 +592,14 @@
 
           <!-- CARD 1 -->
 
-          <div class="swiper-slide">
+          <!-- <div class="swiper-slide">
 
             <div class="program-card">
 
               <div class="program-banner">
 
-                <!-- Background -->
 
                 <img src="assets-new/images/program-1-bg.png" class="program-bg" alt="">
-
-                <!-- Orange Overlay -->
-
-                <!-- <div class="program-overlay"></div> -->
-
-                <!-- Character -->
 
                 <img src="assets-new/images/program-1.png" class="program-character" alt="">
 
@@ -633,7 +626,7 @@
 
             </div>
 
-          </div>
+          </div> -->
 
           <!-- CARD 2 -->
 

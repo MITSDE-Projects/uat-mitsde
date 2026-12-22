@@ -454,35 +454,35 @@
     </section>
 
     <?php
-    $cpt_number    = "01";
-    $cpt_icon      = "fa-rocket";
-    $cpt_badge     = "PGDM (Ex.)";
-    $cpt_title     = "PGDM Executive in Digital Marketing";
-    $cpt_persona   = [
-        "Sales / BD executives",
-        "Marketing coordinators",
-        "Brand executives",
-        "Agency account managers",
-    ];
-    $cpt_from      = "Sr. Executive / Marketing Coordinator";
-    $cpt_to        = "Performance Marketing Manager / Head of Growth";
-    $cpt_motives   = ["Promotion seeker", "Salary accelerator"];
-    $cpt_skills    = [
-        "CAC / LTV economics",
-        "Funnel design & CRO",
-        "Marketing analytics & attribution",
-        "AI-enabled marketing automation",
-        "Budget allocation & ROAS",
-        "Real campaign simulations",
-    ];
-    $cpt_jd_titles = [
-        "Performance Marketing Manager",
-        "Growth Marketing Manager",
-        "Head of Growth",
-        "Demand Generation Manager",
-    ];
-    $cpt_quote     = "Stop managing campaigns. <span>Start owning revenue.</span>";
-    include "career-promise-track.php";
+    // $cpt_number    = "01";
+    // $cpt_icon      = "fa-rocket";
+    // $cpt_badge     = "PGDM (Ex.)";
+    // $cpt_title     = "PGDM Executive in Digital Marketing";
+    // $cpt_persona   = [
+    //     "Sales / BD executives",
+    //     "Marketing coordinators",
+    //     "Brand executives",
+    //     "Agency account managers",
+    // ];
+    // $cpt_from      = "Sr. Executive / Marketing Coordinator";
+    // $cpt_to        = "Performance Marketing Manager / Head of Growth";
+    // $cpt_motives   = ["Promotion seeker", "Salary accelerator"];
+    // $cpt_skills    = [
+    //     "CAC / LTV economics",
+    //     "Funnel design & CRO",
+    //     "Marketing analytics & attribution",
+    //     "AI-enabled marketing automation",
+    //     "Budget allocation & ROAS",
+    //     "Real campaign simulations",
+    // ];
+    // $cpt_jd_titles = [
+    //     "Performance Marketing Manager",
+    //     "Growth Marketing Manager",
+    //     "Head of Growth",
+    //     "Demand Generation Manager",
+    // ];
+    // $cpt_quote     = "Stop managing campaigns. <span>Start owning revenue.</span>";
+    // include "career-promise-track.php";
     ?>
 
     <!-- ═══════════════════════════════════════════════
@@ -525,11 +525,13 @@
                                 <p class="text-dark">Graduates of the PGDM Executive in Digital Marketing can pursue roles such as:</p>
                                 <ul class="ac-list text-dark">
                                     <p><strong>Career Opportunities Include:</strong></p>
-                                    <li>Project Coordinator</li>
-                                    <li>Project Scheduler</li>
-                                    <li>Project Manager</li>
-                                    <li>Senior Project Manager</li>
-                                    <li>Project Planner</li>
+                                    <li>Digital Marketing Manager</li>
+                                    <li>Performance Marketing Manager</li>
+                                    <li>SEO &amp; SEM Manager</li>
+                                    <li>Social Media Marketing Manager</li>
+                                    <li>Growth Marketing Manager</li>
+                                    <li>Digital Marketing Strategist</li>
+                                    <li>Head of Digital Marketing</li>
                                 </ul>
                                 <p>This programme also equips entrepreneurs and startup founders with the skills to scale their businesses through digital platforms.</p>
                             </div>

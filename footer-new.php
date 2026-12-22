@@ -51,7 +51,7 @@
         <ul class="sf-nav-list">
           <li><a href="./">Home</a></li>
           <li><a href="global-exposure">Global Exposure</a></li>
-          <li><a href="pgdm-executive-emba-dual-program">Dual Programs</a></li>
+          <!-- <li><a href="pgdm-executive-emba-dual-program">Dual Programs</a></li> -->
           <!-- <li><a href="careers">Careers</a></li> -->
           <li><a href="application-process">Admissions</a></li>
           <li><a href="refer-friend">Refer a Friend</a></li>
@@ -167,13 +167,13 @@
             <li><a href="post-graduate-certificate-in-digital-marketing">PGCM Digital Marketing</a></li>
           </ul>
         </div>
-        <hr class="sf-prog-hr" />
+        <!-- <hr class="sf-prog-hr" />
         <div class="sf-prog-group">
           <h6 class="sf-prog-heading">Dual Executive Programs</h6>
           <ul class="sf-prog-list">
             <li><a href="pgdm-executive-emba-dual-program">EMBA+ PGDM Executive</a></li>
           </ul>
-        </div>
+        </div> -->
         <!-- <hr class="sf-prog-hr" />
         <div class="sf-prog-group">
           <h6 class="sf-prog-heading">PGDM Courses in Lucknow</h6>

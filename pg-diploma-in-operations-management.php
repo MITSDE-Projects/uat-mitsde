@@ -493,9 +493,10 @@
                                 </svg>
                             </button>
                             <div class="faq-a" style="background: transparent;">
-                                <p class="text-dark">Upon completion of the course, you will be in demand in thriving industries like Information Technology, Pharmaceutical, Petrochemical, Construction, Automotive in challenging roles namely: </p>
+                                <p class="text-dark">Career Opportunities Include:</p>
                                 <ul class="ac-list text-dark">
-                                    <li>Purchasing Manager Plant Manager</li>
+                                    <li>Purchasing Manager</li>
+                                    <li>Plant Manager</li>
                                     <li>Service Operations Director</li>
                                     <li>Supply Chain Manager</li>
                                     <li>Quality Control Officer</li>
