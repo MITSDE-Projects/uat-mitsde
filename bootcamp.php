@@ -97,7 +97,7 @@
     .bc-faculty-card { background: #fff; border: 1px solid var(--bc-line); border-radius: 10px; padding: 22px; height: 100%; }
     .bc-faculty-quote { font-size: var(--fz-normal); color: #374151; border-left: 3px solid var(--bc-orange); padding-left: 14px; margin-bottom: 16px; }
 
-    section[id] { scroll-margin-top: 110px; }
+    section[id] { scroll-margin-top: calc(110px + var(--ann-h)); }
 
     /* Hero badges — center as a group on mobile (matches .ph-left's own 480px centering breakpoint) */
     @media (max-width: 480px) {
