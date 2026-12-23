@@ -280,12 +280,13 @@
     <section class="city-content">
         <div class="container">
 
-            <h2 class="section-heading">Eligibility and Selection Process</h2>
+            <h2 class="section-heading">Admission Process</h2>
             <ul class="ac-list text-dark">
-                <li><strong>Qualification:</strong> a bachelor's degree from a recognised university</li>
-                <li><strong>Work experience:</strong> professional experience is preferred</li>
-                <li><strong>Application review:</strong> submit your application and supporting documents</li>
-                <li><strong>Selection:</strong> shortlisting based on your academic background and professional profile</li>
+                <li>Visit the MIT SDE website and check eligibility.</li>
+                <li>Complete the online application.</li>
+                <li>Submit the application and the required documents.</li>
+                <li>Pay the required applicable fee.</li>
+                <li>Follow the admission confirmation instructions.</li>
             </ul>
             <p>Curious about <strong>MBA in HR fees in Mumbai</strong>? Fees depend on the programme and payment plan, and easy EMI options are available. Our counsellors can share the latest figures, so you can compare <strong>HR courses in Mumbai fees</strong> with confidence.</p>
             <button type="button" class="btn btn-dark rounded-pill px-4 py-2 mt-2 mb-3" data-bs-toggle="modal" data-bs-target="#eqModal">Apply Now</button>

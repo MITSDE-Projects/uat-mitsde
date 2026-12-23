@@ -255,10 +255,11 @@
             <h2 class="section-heading">Admission Process</h2>
             <p>Applying is simple. Here is how it works:</p>
             <ul class="ac-list text-dark">
-                <li><strong>Application submission:</strong> apply online with your academic details</li>
-                <li><strong>Entrance exam evaluation:</strong> your score is reviewed by the admissions team</li>
-                <li>Personal interview or written test</li>
-                <li>Final selection and admission confirmation, so you can begin your studies</li>
+                <li>Visit the MIT SDE website and check eligibility.</li>
+                <li>Complete the online application.</li>
+                <li>Submit the application and the required documents.</li>
+                <li>Pay the required applicable fee.</li>
+                <li>Follow the admission confirmation instructions.</li>
             </ul>
             <button type="button" class="btn btn-dark rounded-pill px-4 py-2 mt-2" data-bs-toggle="modal" data-bs-target="#eqModal">Apply Now!</button>
 

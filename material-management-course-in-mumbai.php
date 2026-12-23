@@ -254,8 +254,14 @@
             <p>Ready to take the next step? Speak to our team about the programme, the learning format and the career support available.</p>
             <button type="button" class="btn btn-dark rounded-pill px-4 py-2 mb-3" data-bs-toggle="modal" data-bs-target="#eqModal">Enquire Now</button>
 
-            <h2 class="section-heading">Admission Requirements</h2>
-            <p>Admission is open to graduates and diploma holders, with relevant work experience. You do not need to be a specialist already; you need an interest in how organisations buy, store and move what they need. If you are planning your <strong>Material Management admission 2026 Mumbai</strong>, our counsellors will check your profile, explain the steps and help you choose the right batch. Applying early also gives you time to plan your study schedule.</p>
+            <h2 class="section-heading">Admission Process</h2>
+            <ul class="ac-list text-dark">
+                <li>Visit the MIT SDE website and check eligibility.</li>
+                <li>Complete the online application.</li>
+                <li>Submit the application and the required documents.</li>
+                <li>Pay the required applicable fee.</li>
+                <li>Follow the admission confirmation instructions.</li>
+            </ul>
             <button type="button" class="btn btn-dark rounded-pill px-4 py-2 mt-2 mb-3" data-bs-toggle="modal" data-bs-target="#eqModal">Apply Now</button>
 
         </div>
