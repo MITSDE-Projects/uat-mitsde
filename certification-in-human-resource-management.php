@@ -5,10 +5,10 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Certification in HR Management Course – MITSDE India</title>
+    <title>Certification in HR Management Course Online | MITSDE</title>
 
     <meta name="description"
-        content="Upgrade your expertise with MITSDE’s certification in HR management course. Learn online, enhance HR skills, and grow professionally." />
+        content="Enroll in MITSDE's online certification in HR management course. 6-month self-paced program covering recruitment, training and HRIS. Apply today." />
 
     <meta name="keywords"
         content="certification in hr management course, hr management certification, online hr management course, MITSDE hr management" />
@@ -20,11 +20,11 @@
     <!-- CANONICAL TAG -->
 
     <!-- OGP TAG -->
-    <meta property="og:title" content="Certification in HR Management Course – MITSDE India">
+    <meta property="og:title" content="Certification in HR Management Course Online | MITSDE">
     <meta property="og:site_name" content="MIT School of Distance Education">
     <meta property="og:url" content="https://mitsde.com/certification-in-human-resource-management">
     <meta property="og:description"
-        content="Upgrade your expertise with MITSDE’s certification in HR management course. Learn online, enhance HR skills, and grow professionally.">
+        content="Enroll in MITSDE's online certification in HR management course. 6-month self-paced program covering recruitment, training and HRIS. Apply today.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://mitsde.com/assets-new/images/banner/human-resource-management.webp">
     <!-- / OG TAG -->
@@ -41,9 +41,9 @@
     {
         "@context": "https://schema.org/",
         "@type": "Product",
-        "name": "Certification in HR Management Course – MITSDE India",
+        "name": "Certification in HR Management Course Online | MITSDE",
         "image": "https://mitsde.com/assets-new/images/banner/human-resource-management.webp",
-        "description": "Upgrade your expertise with MITSDE’s certification in HR management course. Learn online, enhance HR skills, and grow professionally.",
+        "description": "Enroll in MITSDE's online certification in HR management course. 6-month self-paced program covering recruitment, training and HRIS. Apply today.",
         "brand": {
             "@type": "Brand",
             "name": "MITSDE"

@@ -7,11 +7,11 @@
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
 
-    <title>Online MBA Courses in India | Explore Programs | MIT SDE</title>
+    <title>Top Online MBA & One Year MBA Programs in India | MITSDE</title>
 
 
     <meta name="description"
-        content="Explore online MBA courses in India at MIT SDE. Gain industry-relevant skills, flexible learning options, and practical knowledge to advance your career.
+        content="Compare top online MBA programs and one year MBA options in India. MITSDE offers UGC and AICTE-approved MBA courses for working professionals.
  " />
     <meta name="keywords"
         content="" />
@@ -23,11 +23,11 @@
 
     <!-- OGP TAG -->
 
-    <meta property="og:title" content="HR Analytics: Beginner’s Guide | MIT SDE">
+    <meta property="og:title" content="Top Online MBA & One Year MBA Programs in India | MITSDE">
     <meta property="og:site_name" content="MIT School of Distance Education">
     <meta property="og:url" content="https://mitsde.com/online-mba-colleges-in-jaipur">
     <meta property="og:description"
-        content="Explore online MBA courses in India at MIT SDE. Gain industry-relevant skills, flexible learning options, and practical knowledge to advance your career.
+        content="Compare top online MBA programs and one year MBA options in India. MITSDE offers UGC and AICTE-approved MBA courses for working professionals.
  ">
     <meta property="og:type" content="website">
     <meta property="og:image" content="#">
@@ -72,6 +72,75 @@
     <script src="assets/js/api/jquery-1.10.2.min.js"></script>
     <script type="text/javascript" src="assets/js/api/validation.js" charset="UTF-8"></script>
     <!----->
+
+    <!-- course schema -->
+    
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "@id": "https://mitsde.com/online-mba#course",
+  "name": "Online MBA in India",
+  "description": "A 2-year, 4-semester online MBA for working professionals, with specializations in marketing, finance, human resources, IT and systems, operations, project management, and banking and financial services.",
+  "url": "https://mitsde.com/online-mba",
+  "inLanguage": "en",
+  "timeRequired": "P2Y",
+  "provider": {
+    "@type": "EducationalOrganization",
+    "name": "MIT School of Distance Education",
+    "url": "https://mitsde.com",
+    "logo": "https://mitsde.com/assets/images/new/logo-mit-school-of-distance-education.png",
+    "sameAs": [
+      "https://www.facebook.com/MITPuneDistanceEducationOnline",
+      "https://www.instagram.com/mitdistanceeducation/",
+      "https://www.linkedin.com/school/mitsde/",
+      "https://www.youtube.com/@MITSDEPune"
+    ]
+  },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "Online"
+  },
+  "syllabusSections": [
+    {
+      "@type": "Syllabus",
+      "name": "Marketing Management",
+      "description": "Brand strategy, market research, and digital marketing."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Finance Management",
+      "description": "Investment analysis, corporate finance, and risk management."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Human Resource Management",
+      "description": "Talent acquisition, employee engagement, and organizational development."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "IT and Systems Management",
+      "description": "Managing technology, enterprise systems, and IT strategy."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Operations Management",
+      "description": "Supply chain, process optimization, and production planning."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Project Management",
+      "description": "Planning, execution, and monitoring of projects across industries."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Banking and Financial Services",
+      "description": "Corporate banking, investment analysis, and fintech roles."
+    }
+  ]
+}
+</script>
+
 
 </head>
 

@@ -146,7 +146,7 @@
                         </p>
 
                         <p><strong>1.3 What are the benefits of choosing the online / distance mode</strong><br>
-                            <strong>Pursuing an affordable online MBA in Marketing or a distance MBA in Human Resource Management</strong> means unparalleled benefits for both students and working professionals.
+                            <strong>Pursuing an affordable online MBA in Marketing or a distance MBA in <a href="https://mitsde.com/pg-diploma-in-human-resource-management" target="_blank">Human Resource Management</a></strong> means unparalleled benefits for both students and working professionals.
                             <br>
                             <strong>Accessibility:</strong> Anyone with an undergraduate degree can apply, including working professionals. There are no geographic barriers or minimum eligibility criteria.<br>
                             <strong>Flexibility:</strong> One of the perks of choosing an online MBA is that you can learn from the comfort of your own place, while balancing work and study.<br>
@@ -185,7 +185,7 @@
                         <h3>3. Online MBA in Marketing</h3>
 
                         <p><strong>3.1 What does Marketing Specialisation in MBA cover?</strong><br>
-                            <strong>The top distance MBA in Marketing in India</strong> is designed for professionals aiming to excel in brand strategy, consumer behaviour, digital marketing, and omnichannel communication. <strong>Key modules include:</strong>
+                            <strong>The top distance MBA in Marketing in India</strong> is designed for professionals aiming to excel in brand strategy, consumer behaviour, <a href="https://mitsde.com/post-graduate-cetificate-in-digital-marketing" target="_blank">digital marketing</a>, and omnichannel communication. <strong>Key modules include:</strong>
                         </p>
 
                         <ul>
@@ -204,7 +204,7 @@
                         </p>
 
                         <p><strong>3.3 What is the course duration &amp; timings of an Online MBA in HR?</strong><br>
-                            <strong>MITSDE's Online PGDM in Marketing Management</strong> is a comprehensive 24-month program structured for maximum convenience. Students benefit from <strong>fully online delivery with no campus visits required</strong>, <strong>flexible study hours</strong> that adapt to your work schedule, <strong>live and recorded sessions</strong> for optimal learning, and <strong>bi-annual examination cycles</strong>. The flexible timeline allows marketing professionals, entrepreneurs, and career switchers to upgrade their skills without compromising their current commitments.
+                            <strong>MITSDE's Online PGDM in <a href="https://mitsde.com/pg-diploma-in-marketing-management" target="_blank">Marketing Management</a></strong> is a comprehensive 24-month proMram structured for maximum convenience. Students benefit from <strong>fully online delivery with no campus visits required</strong>, <strong>flexible study hours</strong> that adapt to your work schedule, <strong>live and recorded sessions</strong> for optimal learning, and <strong>bi-annual examination cycles</strong>. The flexible timeline allows marketing professionals, entrepreneurs, and career switchers to upgrade their skills without compromising their current commitments.
                         </p>
 
                         <h3>4. How to Choose the Right Program</h3>

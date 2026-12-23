@@ -7,10 +7,10 @@
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
 
-    <title>Distance MBA in Mumbai | Online EMBA Colleges Programs Courses</title>
+    <title>Best MBA Institute in Mumbai: Online Distance MBA | MITSDE</title>
 
     <meta name="description"
-        content="The MIT School of Distance Education offers a distance MBA in Mumbai. Our online EMBA college gives students flexible timing for career growth, approved by AICTE." />
+        content="Looking for the best MBA institute in Mumbai? MITSDE offers an AICTE-approved 24-month distance MBA online. Open to any graduate. Apply now." />
 
     <meta name="keywords"
         content="Distance MBA in Mumbai, Distance MBA college in Mumbai, Online MBA Program in Mumbai, Online MBA Colleges in Mumbai, Distance MBA Courses in Mumbai, Distance EMBA in Mumbai, Online EMBA Colleges in Mumbai, Online EMBA Programs in Mumbai, Online EMBA Courses in Mumbai." />
@@ -25,11 +25,11 @@
 
     <!-- OGP TAG -->
 
-    <meta property="og:title" content="Distance MBA in Mumbai | Online EMBA Colleges Programs Courses">
+    <meta property="og:title" content="Best MBA Institute in Mumbai: Online Distance MBA | MITSDE">
     <meta property="og:site_name" content="MIT School of Distance Education">
     <meta property="og:url" content="https://mitsde.com/distance-mba-in-mumbai">
     <meta property="og:description"
-        content="The MIT School of Distance Education offers a distance MBA in Mumbai. Our online EMBA college gives students flexible timing for career growth, approved by AICTE.">
+        content="Looking for the best MBA institute in Mumbai? MITSDE offers an AICTE-approved 24-month distance MBA online. Open to any graduate. Apply now.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://mitsde.com/assets/images/city/mumbai/distance-mba-in-mumbai.jpg">
 
@@ -65,6 +65,109 @@
     <script src="assets/js/api/jquery-1.10.2.min.js"></script>
     <script type="text/javascript" src="assets/js/api/validation.js" charset="UTF-8"></script>
     <!----->
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://mitsde.com/distance-mba-in-mumbai#breadcrumb",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://mitsde.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Distance MBA in Mumbai",
+      "item": "https://mitsde.com/distance-mba-in-mumbai"
+    }
+  ]
+}
+</script>
+
+<!-- course schema -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "@id": "https://mitsde.com/distance-mba-in-mumbai#course",
+  "name": "Distance MBA in Mumbai",
+  "description": "A 24-month distance Executive MBA for working professionals in Mumbai, covering management principles, marketing, finance, human resources, operations, strategic management, information technology for managers and specialised electives.",
+  "url": "https://mitsde.com/distance-mba-in-mumbai",
+  "inLanguage": "en",
+  "timeRequired": "P24M",
+  "coursePrerequisites": "Bachelor's degree from a recognized university. Relevant work experience is preferred but not mandatory.",
+  "provider": {
+    "@type": "EducationalOrganization",
+    "name": "MIT School of Distance Education",
+    "url": "https://mitsde.com",
+    "logo": "https://mitsde.com/assets/images/new/logo-mit-school-of-distance-education.png",
+    "sameAs": [
+      "https://www.facebook.com/MITPuneDistanceEducationOnline",
+      "https://www.instagram.com/mitdistanceeducation/",
+      "https://www.linkedin.com/school/mitsde/",
+      "https://www.youtube.com/@MITSDEPune"
+    ]
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "105000",
+    "priceCurrency": "INR",
+    "category": "Paid"
+  },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "Online"
+  },
+  "syllabusSections": [
+    {
+      "@type": "Syllabus",
+      "name": "Management Principles and Practices",
+      "description": "Core principles and practices of management."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Marketing Management",
+      "description": "Marketing management concepts for managers."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Financial Management",
+      "description": "Financial management concepts for managers."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Human Resource Management",
+      "description": "Managing people and organisational behaviour."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Operations Management",
+      "description": "Managing operations and processes."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Strategic Management",
+      "description": "Business strategy and decision-making."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Information Technology for Managers",
+      "description": "Using information technology in management."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Elective Courses",
+      "description": "Specialised electives in areas such as finance, marketing and operations."
+    }
+  ]
+}
+</script>
+
 
     <?php include "new-city-page-google-code.html"; ?>
 </head>

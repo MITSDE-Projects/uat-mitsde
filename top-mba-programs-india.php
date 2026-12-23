@@ -217,7 +217,7 @@
                         <h3>Core Specializations</h3>
 
                         <ul>
-                            <li><strong>Finance:</strong> For banking, corporate finance, credit roles, and planning roles.</li>
+                            <li><strong>Finance:</strong> For banking, corporate <a href="https://mitsde.com/pg-diploma-in-finance-management">finance</a>, credit roles, and planning roles.</li>
                             <li><strong>Marketing:</strong> For brand roles, sales, growth roles, and digital marketing tracks.</li>
                             <li><strong>HR:</strong> For hiring, training, employee relations, and HR operations roles.</li>
                             <li><strong>Operations:</strong> For supply chain, process roles, manufacturing support, and service operations.</li>
@@ -239,7 +239,7 @@
 
                         <h3>Executive MBA Or EMBA</h3>
 
-                        <p>This format is meant for working professionals with experience. The class profiles are different, and learning often focuses more on leadership and business decisions. Many EMBAs follow weekend classes or short campus modules. If you want a role jump without leaving work for long, this can suit you.</p>
+                        <p>This format is meant for working professionals with experience. The class profiles are different, and learning often focuses more on leadership and business decisions. Many <a href="https://mitsde.com/executive-mba">EMBAs</a> follow weekend classes or short campus modules. If you want a role jump without leaving work for long, this can suit you.</p>
 
                         <h3>Part-Time And Online MBA</h3>
 
@@ -251,7 +251,7 @@
 
                         <h3>Based On Career Goals, ROI, And Trends</h3>
 
-                        <p>We start with your goal. Do you want marketing, finance, HR, operations, analytics, or a tech-linked path like MBA IT management? Then we compare ROI using fees, outcomes, and role alignment.</p>
+                        <p>We start with your goal. Do you want <a href="https://mitsde.com/pg-diploma-in-marketing-management">marketing</a>, finance, HR, operations, analytics, or a tech-linked path like MBA IT management? Then we compare ROI using fees, outcomes, and role alignment.</p>
 
                         <h3>Specialization Fit, Location, And Network</h3>
 

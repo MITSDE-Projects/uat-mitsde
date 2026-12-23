@@ -6,9 +6,9 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Online PG Diploma In Human Resource Management (HRM) | MITSDE - 2026</title>
+    <title>Online PG Diploma in Human Resource Management | MITSDE</title>
 
-    <meta name="description" content="Online PG Diploma in Human Resource Management at MITSDE is an AICTE-approved online program with 40+ years of educational legacy, flexible learning, and 100% placement support. Admissions open for 2026." />
+    <meta name="description" content="Pursue an Online PG Diploma in Human Resource Management at MITSDE. Gain practical HR skills and industry-relevant knowledge through flexible learning. Enrol Now!" />
 
     <meta name="keywords" content="pgdm in hr, Human Resource Management, pgdm in human resource management, pgdm hr courses, pgdm in hr management, pgdm in hr colleges, mba in hr, mba human resource management, mba in hr online, HR Management colleges in India, Pune, Mumbai" />
 
@@ -18,11 +18,11 @@
 
     <!-- CANONICAL TAG -->
 
-    <meta property="og:title" content="Online PG Diploma In Human Resource Management (HRM) | MITSDE - 2026">
+    <meta property="og:title" content="Online PG Diploma in Human Resource Management | MITSDE">
     <meta property="og:site_name" content="MIT School of Distance Education">
     <meta property="og:url" content="https://mitsde.com/pg-diploma-in-human-resource-management">
     <meta property="og:description"
-        content="Online PG Diploma in Human Resource Management at MITSDE is an AICTE-approved online program with 40+ years of educational legacy, flexible learning, and 100% placement support. Admissions open for 2026.">
+        content="Pursue an Online PG Diploma in Human Resource Management at MITSDE. Gain practical HR skills and industry-relevant knowledge through flexible learning. Enrol Now!">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://mitsde.com/assets-new/images/banner/human-resource-management.webp">
 
@@ -43,7 +43,7 @@
             "@type": "Product",
             "name": "Distance PGDM In Human Resourse Management | Online PGDM in HR",
             "image": "https://mitsde.com/assets-new/images/banner/human-resource-management.webp",
-            "description": "Online PG Diploma in Human Resource Management at MITSDE is an AICTE-approved online program with 40+ years of educational legacy, flexible learning, and 100% placement support. Admissions open for 2026.",
+            "description": "Pursue an Online PG Diploma in Human Resource Management at MITSDE. Gain practical HR skills and industry-relevant knowledge through flexible learning. Enrol Now!",
             "brand": {
                 "@type": "Brand",
                 "name": "MITSDE"

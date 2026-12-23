@@ -7,11 +7,11 @@
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
 
-    <title>Top Online MBA Colleges in Jaipur</title>
+    <title>MBA in Jaipur | Online MBA Colleges in Jaipur | MITSDE</title>
 
 
     <meta name="description"
-        content="Upgrade your career with MITSDE, one of the leading online MBA colleges in Jaipur. Our programs combine academic excellence with practical insights, preparing students for leadership roles across IT, finance, manufacturing, tourism, and startups in Jaipur. With flexible learning options, interactive video lectures, and affordable fees, MITSDE makes it easy to pursue an online MBA in Jaipur while balancing work and personal commitments.
+        content="Looking for an MBA in Jaipur? Explore MITSDE's online MBA for working professionals with flexible learning and EMI options. Apply now.
  " />
     <meta name="keywords"
         content="" />
@@ -27,7 +27,7 @@
     <meta property="og:site_name" content="MIT School of Distance Education">
     <meta property="og:url" content="https://mitsde.com/online-mba-colleges-in-jaipur">
     <meta property="og:description"
-        content="Upgrade your career with MITSDE, one of the leading online MBA colleges in Jaipur. Our programs combine academic excellence with practical insights, preparing students for leadership roles across IT, finance, manufacturing, tourism, and startups in Jaipur. With flexible learning options, interactive video lectures, and affordable fees, MITSDE makes it easy to pursue an online MBA in Jaipur while balancing work and personal commitments.
+        content="Looking for an MBA in Jaipur? Explore MITSDE's online MBA for working professionals with flexible learning and EMI options. Apply now.
  ">
     <meta property="og:type" content="website">
     <meta property="og:image" content="#">
@@ -87,6 +87,96 @@
     <script src="assets/js/api/jquery-1.10.2.min.js"></script>
     <script type="text/javascript" src="assets/js/api/validation.js" charset="UTF-8"></script>
     <!----->
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://mitsde.com/online-mba-colleges-in-jaipur#breadcrumb",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://mitsde.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Online MBA Colleges in Jaipur",
+      "item": "https://mitsde.com/online-mba-colleges-in-jaipur"
+    }
+  ]
+}
+</script>
+
+<!-- course schema -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "@id": "https://mitsde.com/online-mba-colleges-in-jaipur#course",
+  "name": "Online MBA in Jaipur",
+  "description": "A 2-year online MBA programme for working professionals in Jaipur, with specializations in project management, operations, human resources, marketing and finance, banking and financial services, IT management, and logistics and supply chain.",
+  "url": "https://mitsde.com/online-mba-colleges-in-jaipur",
+  "inLanguage": "en",
+  "timeRequired": "P2Y",
+  "provider": {
+    "@type": "EducationalOrganization",
+    "name": "MIT School of Distance Education",
+    "url": "https://mitsde.com",
+    "logo": "https://mitsde.com/assets/images/new/logo-mit-school-of-distance-education.png",
+    "sameAs": [
+      "https://www.facebook.com/MITPuneDistanceEducationOnline",
+      "https://www.instagram.com/mitdistanceeducation/",
+      "https://www.linkedin.com/school/mitsde/",
+      "https://www.youtube.com/@MITSDEPune"
+    ]
+  },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "Online"
+  },
+  "syllabusSections": [
+    {
+      "@type": "Syllabus",
+      "name": "Project Management",
+      "description": "Plan, execute, and manage projects efficiently."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Operations Management",
+      "description": "Supply chain, logistics, and process optimization."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Human Resource Management",
+      "description": "Recruitment, employee engagement, and performance management."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Marketing and Finance",
+      "description": "Marketing strategies combined with financial decision-making."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Banking and Financial Services",
+      "description": "Roles in corporate banking, investment, and fintech."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "IT Management",
+      "description": "Managing technology projects and IT infrastructure."
+    },
+    {
+      "@type": "Syllabus",
+      "name": "Logistics and Supply Chain",
+      "description": "Optimizing global and local supply chains."
+    }
+  ]
+}
+</script>
 
 </head>
 

@@ -190,7 +190,7 @@
                     <div class="pgcs-card">
                         <div class="gae-module-grid mt-0">
                             <div class="gae-module-card"><h4 class="mb-0">Principles of Management &amp; Leadership Skills</h4></div>
-                            <div class="gae-module-card"><h4 class="mb-0">Project Planning &amp; Scheduling</h4></div>
+                            <div class="gae-module-card"><h4 class="mb-0"><a style="color: black;" href="https://mitsde.com/pg-diploma-in-project-management">Project Planning &amp; Scheduling</a></h4></div>
                             <div class="gae-module-card"><h4 class="mb-0">Project Costing &amp; Budgeting</h4></div>
                             <div class="gae-module-card"><h4 class="mb-0">Risk Management &amp; Quality Assurance</h4></div>
                             <div class="gae-module-card"><h4 class="mb-0">Agile &amp; Scrum Methodologies</h4></div>

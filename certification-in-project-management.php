@@ -5,10 +5,10 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Certification in Project Management Course – MITSDE India</title>
+    <title>Certification in Project Management Course Online | MITSDE</title>
 
     <meta name="description"
-        content="Boost your career with MITSDE’s certification in project management course. Gain practical skills online and become industry-ready today." />
+        content="Enroll in MITSDE's online certification in project management course. 6-month self-paced program covering planning, risk and Agile. Apply today." />
 
     <meta name="keywords"
         content="certification in project management course, project management certification, online project management course, MITSDE project management" />
@@ -20,11 +20,11 @@
     <!-- CANONICAL TAG -->
 
     <!-- OGP TAG -->
-    <meta property="og:title" content="Certification in Project Management Course – MITSDE India">
+    <meta property="og:title" content="Certification in Project Management Course Online | MITSDE">
     <meta property="og:site_name" content="MIT School of Distance Education">
     <meta property="og:url" content="https://mitsde.com/certification-in-project-management">
     <meta property="og:description"
-        content="Boost your career with MITSDE’s certification in project management course. Gain practical skills online and become industry-ready today.">
+        content="Enroll in MITSDE's online certification in project management course. 6-month self-paced program covering planning, risk and Agile. Apply today.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://mitsde.com/assets-new/images/banner/project-management.webp">
     <!-- / OG TAG -->
@@ -41,9 +41,9 @@
     {
         "@context": "https://schema.org/",
         "@type": "Product",
-        "name": "Certification in Project Management Course – MITSDE India",
+        "name": "Certification in Project Management Course Online | MITSDE",
         "image": "https://mitsde.com/assets-new/images/banner/project-management.webp",
-        "description": "Boost your career with MITSDE’s certification in project management course. Gain practical skills online and become industry-ready today.",
+        "description": "Enroll in MITSDE's online certification in project management course. 6-month self-paced program covering planning, risk and Agile. Apply today.",
         "brand": {
             "@type": "Brand",
             "name": "MITSDE"
