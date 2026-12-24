@@ -4459,6 +4459,28 @@ input.valid, select.valid, textarea.valid { border-color: #22c55e !important; }
   opacity: 1;
 }
 
+/* Auto-peek (2026-12-24): opens by itself so visitors notice it (mobile has no hover).
+   8s cycle, starts OPEN: opens at once (0.5s) → open 1.5s → closes (0.5s) → closed 5.5s → repeats; 5 times then stays closed.
+   Hover still opens it: !important beats the animated value, the count keeps running.
+   To remove: delete this block. */
+.eq-sticky-tab { animation: eq-peek 8s ease-in-out 5; }
+.eq-sticky-label { animation: eq-peek-label 8s ease-in-out 5; }
+.eq-sticky-tab:hover { width: 38px !important; }
+.eq-sticky-tab:hover .eq-sticky-label { opacity: 1 !important; }
+@keyframes eq-peek {
+  0% { width: 12px; }
+  6.25%, 25% { width: 38px; }
+  31.25%, 100% { width: 12px; }
+}
+@keyframes eq-peek-label {
+  0%, 5% { opacity: 0; }
+  8%, 23% { opacity: 1; }
+  26%, 100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .eq-sticky-tab, .eq-sticky-label { animation: none; }
+}
+
 /* ── Faculty card bio (fc-*) ── */
 .fc-bio { margin-top: 10px; font-size: var(--fz-small); line-height: 1.65; color: #4b5563; text-align: left; }
 .fc-bio-rest { display: none; }
