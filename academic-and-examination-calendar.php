@@ -10,7 +10,7 @@
 
     <title>Academic And Examination Calendars | MIT School of Distance Education</title>
     <meta name="description" content="View the Academic and Examination Calendar for MIT School of Distance Education. Key dates for admissions, sessions, assignments, examinations, and result declarations." />
-    <meta name="robots" content="noindex, nofollow">
+    <meta name="robots" content="index, follow">
     <meta name="keywords" content="MITSDE academic calendar, examination calendar, assignment deadlines, exam schedule, distance education calendar, MITSDE 2026" />
 
     <!-- CANONICAL TAG -->

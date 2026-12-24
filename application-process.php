@@ -8,7 +8,7 @@
     <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
 
     <title>Application Process | Admission Process at MITSDE</title>
-    <meta name="robots" content="noindex, nofollow">
+    <meta name="robots" content="index, follow">
 
     <meta name="description"
         content="Explore MITSDE's admission and application process—simple steps to enroll in distance programs. Start your journey with us today!" />
