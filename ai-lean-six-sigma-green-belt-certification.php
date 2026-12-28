@@ -44,7 +44,7 @@
             "@type": "Offer",
             "url": "https://mitsde.com/ai-lean-six-sigma-green-belt-certification",
             "priceCurrency": "INR",
-            "price": "17110",
+            "price": "17200",
             "priceValidUntil": "2026-12-31",
             "availability": "https://schema.org/InStock",
             "itemCondition": "https://schema.org/NewCondition"
@@ -129,7 +129,7 @@
                         <li>
                             <div class="program-feature">
                                 <p>Program Fee <small>(incl. GST)</small></p>
-                                <span>₹ 17,110/-</span>
+                                <span>₹ 17,200/-</span>
                             </div>
                         </li>
                         <li class="enquiry-btn-wrap">
@@ -484,7 +484,7 @@
                 <div class="fs-card">
                     <div class="fs-left">
                         <p>Full course fee</p>
-                        <h3 class="fs-main-amount">INR 17,110/-</h3>
+                        <h3 class="fs-main-amount">INR 17,200/-</h3>
                         <p>Inclusive of all taxes</p>
                         <a href="#" data-bs-toggle="modal" data-bs-target="#eqModal" class="btn-fs-dark">Talk to our expert</a>
                     </div>
