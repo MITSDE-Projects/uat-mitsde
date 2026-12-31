@@ -65,6 +65,262 @@
 
         <div class="container">
 
+            <!-- January to March -->
+            <div class="tbl-wrap">
+                <table class="tbl">
+                    <thead>
+                        <tr>
+                            <th colspan="7" class="tbl-accent">
+                                <strong>Academic Calendar : January to March 2027</strong>
+                            </th>
+                        </tr>
+                        <tr>
+                            <th class="tbl-label">Month</th>
+                            <th>Cohort live sessions</th>
+                            <th>MIT Office of Career Services</th>
+                            <th>MITSDE LABS</th>
+                            <th>MITSDE Bootcamp</th>
+                            <th>E-Induction / LMS Orientation Session</th>
+                            <th>MITSDE SynergySphere</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <!-- January -->
+                        <tr>
+                            <td class="tbl-label tbl-accent bg-light" rowspan="7">January</td>
+                            <td>C15 Batch: 06th to 08th January</td>
+                            <td>01st to 03rd January</td>
+                            <td>10th January</td>
+                            <td>17th January</td>
+                            <td>09th January</td>
+                            <td>09th January</td>
+                        </tr>
+
+                        <tr>
+                            <td>C15 Batch: 13th to 15th January</td>
+                            <td>04th to 10th January</td>
+                            <td>16th January</td>
+                            <td>23rd January</td>
+                            <td>-</td>
+                            <td>23rd January</td>
+                        </tr>
+
+                        <tr>
+                            <td>C17 Batch: 15th January</td>
+                            <td>11th to 17th January</td>
+                            <td>17th January</td>
+                            <td>24th January</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C15 Batch: 20th to 22nd January</td>
+                            <td>18th to 24th January</td>
+                            <td>24th January</td>
+                            <td>30th January</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C17 Batch: 21st and 22nd January</td>
+                            <td>25th to 31st January</td>
+                            <td>30th January</td>
+                            <td>31st January</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C15 Batch: 27th to 29th January</td>
+                            <td>-</td>
+                            <td>31st January</td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C17 Batch: 28th and 29th January</td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <!-- February -->
+                        <tr>
+                            <td class="tbl-label tbl-accent bg-light" rowspan="8">February</td>
+                            <td>C15 Batch: 03rd to 05th February</td>
+                            <td>01st to 07th February</td>
+                            <td>06th February</td>
+                            <td>06th February</td>
+                            <td>13th February</td>
+                            <td>13th February</td>
+                        </tr>
+
+                        <tr>
+                            <td>C17 Batch: 04th and 05th February</td>
+                            <td>08th to 14th February</td>
+                            <td>07th February</td>
+                            <td>07th February</td>
+                            <td>-</td>
+                            <td>27th February</td>
+                        </tr>
+
+                        <tr>
+                            <td>C15 Batch: 10th to 12th February</td>
+                            <td>15th to 21st February</td>
+                            <td>14th February</td>
+                            <td>13th February</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C17 Batch: 11th and 12th February</td>
+                            <td>22nd to 28th February</td>
+                            <td>20th February</td>
+                            <td>14th February</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C15 Batch: 17th to 19th February</td>
+                            <td>-</td>
+                            <td>21st February</td>
+                            <td>20th February</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C17 Batch: 18th and 19th February</td>
+                            <td>-</td>
+                            <td>28th February</td>
+                            <td>21st February</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C15 Batch: 24th to 26th February</td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>27th February</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C16 Batch: 25th and 26th February</td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>28th February</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <!-- March -->
+                        <tr>
+                            <td class="tbl-label tbl-accent bg-light" rowspan="9">March</td>
+                            <td>C15 Batch: 03rd to 05th March</td>
+                            <td>01st to 07th March</td>
+                            <td>06th March</td>
+                            <td>06th March</td>
+                            <td>13th March</td>
+                            <td>13th March</td>
+                        </tr>
+
+                        <tr>
+                            <td>C17 Batch: 04th and 05th March</td>
+                            <td>08th to 14th March</td>
+                            <td>07th March</td>
+                            <td>07th March</td>
+                            <td>-</td>
+                            <td>27th March</td>
+                        </tr>
+
+                        <tr>
+                            <td>C15 Batch: 10th to 12th March</td>
+                            <td>15th to 21st March</td>
+                            <td>14th March</td>
+                            <td>13th March</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C17 Batch: 11th and 12th March</td>
+                            <td>22nd to 28th March</td>
+                            <td>20th March</td>
+                            <td>14th March</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C15 Batch: 17th to 19th March</td>
+                            <td>29th to 31st March</td>
+                            <td>21st March</td>
+                            <td>20th March</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C17 Batch: 18th and 19th March</td>
+                            <td>-</td>
+                            <td>28th March</td>
+                            <td>21st March</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C15 Batch: 24th to 26th March</td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>27th March</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C17 Batch: 25th and 26th March</td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>28th March</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>C15 Batch: 31st March</td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+
+            <p>
+                <strong>
+                    [*This is a tentative calendar for January, February and March 2027.
+                    The days are subject to change depending on parallel sessions.
+                    The academic calendar will be updated quarterly.]
+                </strong>
+            </p>
+
             <!-- October to December -->
             <div class="tbl-wrap">
                 <table class="tbl">
